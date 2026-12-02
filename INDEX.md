@@ -48,6 +48,11 @@ Start in [`docs/memory/`](docs/memory/).
 
 Start in [`docs/interaction/`](docs/interaction/) and [`case-studies/`](case-studies/).
 
+### Telephone access and modem preservation
+
+- [Why 56k modems needed a digital end — D-Modem, V.90/V.91 and PCM channel constraints](docs/interaction/why-56k-modems-needed-a-digital-end.md) — first treatment, with a modern preservation lead and an unexecuted lab plan.
+- Still deepen: RS-232/UART control, Bell modem lineage, ISP modem-bank operations and the early packet-network substrate.
+
 ### Architecture and compatibility fossils
 
 - word lengths;
