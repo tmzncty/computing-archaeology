@@ -169,6 +169,8 @@ Still missing:
 - UARTs and baud-rate generators;
 - why serial control lines survived into software APIs long after acoustic modems disappeared.
 
+**Partial first treatment:** [56k digital modem topology and D-Modem preservation lead](docs/interaction/why-56k-modems-needed-a-digital-end.md) covers the V.34 → V.90/V.91/V.92 transition, PCM bearer constraints and a proposed reproduction experiment. Earlier Bell modem lineage, physical serial control, period ISP equipment and independently measured experiments remain open.
+
 ### P1-C — Disk and removable-media geometry after RAMAC
 
 Still missing:
