@@ -80,6 +80,10 @@ Start with [`case-studies/gosfap/why-a-software-fund-was-not-a-software-ecosyste
 
 Start with [`case-studies/regular-65537-gon/`](case-studies/regular-65537-gon/) and [`experiments/raster-circle-vs-65537/`](experiments/raster-circle-vs-65537/).
 
+### Contemporary practice: scoped kernel versions
+
+- [eBPFOS (2026): when kernel code becomes a scoped versioned resource](case-studies/contemporary-practice/2026-ebpfos-scoped-kernel-replacement.md) — pinned upstream evidence, live replacement versus verifier acceptance, ext4 runtime cohort, shared-state contracts, formal-model limitations and an unexecuted reproduction plan. Contemporary observation; not a completed historical lineage.
+
 ## Manufacturing civilization
 
 ### Semiconductor manufacturing
