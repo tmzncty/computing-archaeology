@@ -258,6 +258,8 @@ These matter to a full computing archaeology but can follow the hardware/infrast
 
 ### Displays, keyboards, mice and printing
 
+**Partial first treatment:** [inorganic thin-film EL displays and the ALE/ALD manufacturing bridge](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) covers portable-computer display constraints and one cross-industry process lineage. Period panel manuals, color EL, LCD/plasma transitions, and the broader display spine remain open.
+
 - line printers;
 - CRT raster scanning versus vector displays;
 - framebuffer memory;
