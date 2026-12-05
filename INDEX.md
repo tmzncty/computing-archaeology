@@ -48,6 +48,10 @@ Start in [`docs/memory/`](docs/memory/).
 
 Start in [`docs/interaction/`](docs/interaction/) and [`case-studies/`](case-studies/).
 
+### Displays and the portable-computer transition
+
+- [Why thin-film electroluminescent displays mattered](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) — inorganic ACTFEL, GRiD Compass and DG/One, high-field reliability, power tradeoffs, and the historical EL → ALE/ALD manufacturing bridge; first treatment, with primary-source gaps explicitly recorded.
+
 ### Telephone access and modem preservation
 
 - [Why 56k modems needed a digital end — D-Modem, V.90/V.91 and PCM channel constraints](docs/interaction/why-56k-modems-needed-a-digital-end.md) — first treatment, with a modern preservation lead and an unexecuted lab plan.
