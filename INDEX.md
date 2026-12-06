@@ -33,6 +33,7 @@ Start in [`docs/electromechanical/`](docs/electromechanical/), [`docs/electronic
 - magnetic core;
 - tape locality;
 - RAMAC/direct-access disk.
+- [Why storage media coexist: from punched cards to long-term archives](docs/memory/why-storage-media-coexist.md) — comparative map of removable media, bubble memory, flash, Optane, tape archives, glass/DNA research and preservation dependencies; first treatment, with device-level sources still to deepen.
 
 Start in [`docs/memory/`](docs/memory/).
 
