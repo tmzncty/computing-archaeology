@@ -35,6 +35,8 @@ Start in [`docs/electromechanical/`](docs/electromechanical/), [`docs/electronic
 - RAMAC/direct-access disk.
 - [Why storage media coexist: from punched cards to long-term archives](docs/memory/why-storage-media-coexist.md) — comparative map of removable media, bubble memory, flash, Optane, tape archives, glass/DNA research and preservation dependencies; first treatment, with device-level sources still to deepen.
 
+- [MFlashKV (2026): accelerator-driven storage I/O](docs/memory/mflashkv-accelerator-driven-storage.md) — contemporary case; model-aware KV placement, device-side queues, overlap constraints and synthetic latency exercise; paper full text and historical lineage pending.
+
 Start in [`docs/memory/`](docs/memory/).
 
 ### Punched media, batch and interactive computing
