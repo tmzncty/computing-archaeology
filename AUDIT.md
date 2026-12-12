@@ -311,6 +311,8 @@ Power supplies + VRMs + decoupling + crystal oscillators + PLL/DLL + clock trees
 
 ### Field Set D — I/O becomes infrastructure
 
+First treatment: [System/360 channel completion and recovery](docs/io/why-channel-programs-needed-completion-status.md), with a [two-manual primary-source map](docs/references/system360-channel-completion-source-map.md). The proposed trace is not implemented.
+
 IBM channels + SPOOL/line printers + current loop/RS-232/UART/modems + interrupt/DMA evolution.
 
 ### Field Set E — Storage geometry gets hidden
