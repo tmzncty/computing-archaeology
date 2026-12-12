@@ -33,6 +33,9 @@ Start in [`docs/electromechanical/`](docs/electromechanical/), [`docs/electronic
 - magnetic core;
 - tape locality;
 - RAMAC/direct-access disk.
+- [Why storage media coexist: from punched cards to long-term archives](docs/memory/why-storage-media-coexist.md) — comparative map of removable media, bubble memory, flash, Optane, tape archives, glass/DNA research and preservation dependencies; first treatment, with device-level sources still to deepen.
+
+- [MFlashKV (2026): accelerator-driven storage I/O](docs/memory/mflashkv-accelerator-driven-storage.md) — contemporary case; model-aware KV placement, device-side queues, overlap constraints and synthetic latency exercise; paper full text and historical lineage pending.
 
 Start in [`docs/memory/`](docs/memory/).
 
@@ -48,6 +51,15 @@ Start in [`docs/memory/`](docs/memory/).
 
 Start in [`docs/interaction/`](docs/interaction/) and [`case-studies/`](case-studies/).
 
+### Displays and the portable-computer transition
+
+- [Why thin-film electroluminescent displays mattered](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) — inorganic ACTFEL, GRiD Compass and DG/One, high-field reliability, power tradeoffs, and the historical EL → ALE/ALD manufacturing bridge; first treatment, with primary-source gaps explicitly recorded.
+
+### Telephone access and modem preservation
+
+- [Why 56k modems needed a digital end — D-Modem, V.90/V.91 and PCM channel constraints](docs/interaction/why-56k-modems-needed-a-digital-end.md) — first treatment, with a modern preservation lead and an unexecuted lab plan.
+- Still deepen: RS-232/UART control, Bell modem lineage, ISP modem-bank operations and the early packet-network substrate.
+
 ### Architecture and compatibility fossils
 
 - word lengths;
@@ -59,6 +71,13 @@ Start in [`docs/interaction/`](docs/interaction/) and [`case-studies/`](case-stu
 
 Start in [`docs/architecture/`](docs/architecture/) and [`docs/standards/`](docs/standards/).
 
+### Software reuse and institutional infrastructure
+
+- Soviet GosFAP: federated catalogues, program distribution, compatibility, maintenance obligations and the economics of actual reuse;
+- first-pass case study; national adoption rates and causal attribution remain open.
+
+Start with [`case-studies/gosfap/why-a-software-fund-was-not-a-software-ecosystem.md`](case-studies/gosfap/why-a-software-fund-was-not-a-software-ecosystem.md).
+
 ### Representation, geometry, and rasterization
 
 - exact mathematical objects versus executable geometric procedures;
@@ -67,6 +86,10 @@ Start in [`docs/architecture/`](docs/architecture/) and [`docs/standards/`](docs
 - preservation of source structure that a rendered image can erase.
 
 Start with [`case-studies/regular-65537-gon/`](case-studies/regular-65537-gon/) and [`experiments/raster-circle-vs-65537/`](experiments/raster-circle-vs-65537/).
+
+### Contemporary practice: scoped kernel versions
+
+- [eBPFOS (2026): when kernel code becomes a scoped versioned resource](case-studies/contemporary-practice/2026-ebpfos-scoped-kernel-replacement.md) — pinned upstream evidence, live replacement versus verifier acceptance, ext4 runtime cohort, shared-state contracts, formal-model limitations and an unexecuted reproduction plan. Contemporary observation; not a completed historical lineage.
 
 ## Manufacturing civilization
 

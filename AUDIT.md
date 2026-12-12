@@ -169,7 +169,11 @@ Still missing:
 - UARTs and baud-rate generators;
 - why serial control lines survived into software APIs long after acoustic modems disappeared.
 
-### P1-C — Disk and removable-media geometry after RAMAC
+**Partial first treatment:** [56k digital modem topology and D-Modem preservation lead](docs/interaction/why-56k-modems-needed-a-digital-end.md) covers the V.34 → V.90/V.91/V.92 transition, PCM bearer constraints and a proposed reproduction experiment. Earlier Bell modem lineage, physical serial control, period ISP equipment and independently measured experiments remain open.
+
+### P1-C — Disk and removable-media geometry after RAMAC 
+
+**Partial comparative treatment:** [storage media coexistence and archival dependency chains](docs/memory/why-storage-media-coexist.md) adds a mechanism/workload map covering removable magnetic and optical media, flash, bubble memory, Optane, tape archival deployment, and glass/DNA research. It does not close the device-specific geometry, controller, interface or period-source gaps listed below.
 
 Still missing:
 
@@ -256,6 +260,8 @@ These matter to a full computing archaeology but can follow the hardware/infrast
 
 ### Displays, keyboards, mice and printing
 
+**Partial first treatment:** [inorganic thin-film EL displays and the ALE/ALD manufacturing bridge](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) covers portable-computer display constraints and one cross-industry process lineage. Period panel manuals, color EL, LCD/plasma transitions, and the broader display spine remain open.
+
 - line printers;
 - CRT raster scanning versus vector displays;
 - framebuffer memory;
@@ -304,6 +310,8 @@ SRAM + DRAM + sense/refresh + SDRAM/DDR + ROM/EEPROM/Flash + cache/ECC.
 Power supplies + VRMs + decoupling + crystal oscillators + PLL/DLL + clock trees/jitter.
 
 ### Field Set D — I/O becomes infrastructure
+
+First treatment: [System/360 channel completion and recovery](docs/io/why-channel-programs-needed-completion-status.md), with a [two-manual primary-source map](docs/references/system360-channel-completion-source-map.md). The proposed trace is not implemented.
 
 IBM channels + SPOOL/line printers + current loop/RS-232/UART/modems + interrupt/DMA evolution.
 
