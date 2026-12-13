@@ -69,6 +69,8 @@ Start in [`docs/interaction/`](docs/interaction/) and [`case-studies/`](case-stu
 - low-cost 6502 economics;
 - ASCII/EBCDIC/device control fossils.
 
+- [After commercial exit: DEC Alpha, Shenwei and the survival of architecture](docs/architecture/alpha-and-shenwei-after-commercial-exit.md) — early Alpha-related reporting, SW1600/SW26010, public software traces and the 2026 Inkbox preservation lead; instruction-level genealogy and hardware reproduction remain open.
+
 Start in [`docs/architecture/`](docs/architecture/) and [`docs/standards/`](docs/standards/).
 
 ### Software reuse and institutional infrastructure
