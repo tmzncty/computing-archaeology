@@ -157,6 +157,8 @@ Coverage includes wire bonding, flip-chip, multidie packaging, hybrid bonding, m
 
 ### Speed infrastructure
 
+- [Hollow-core fibre and the speed-of-light floor](docs/interconnect/hollow-core-fibre-and-the-speed-of-light.md) — optical confinement, manufacturing constraints, measured loss versus deployment, and synthetic propagation budgets.
+
 [`SPEED.md`](SPEED.md) follows performance pressure into:
 
 - EUV stochastic yield;
