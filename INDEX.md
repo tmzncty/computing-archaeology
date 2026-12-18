@@ -139,6 +139,10 @@ See:
 
 Coverage includes wire bonding, flip-chip, multidie packaging, hybrid bonding, moisture/popcorn cracking, electromigration, TDDB, BTI, hot carriers, whiskers, CAF/ECM, connector fretting, LGA sockets, high-speed PCB roughness/weave, via stubs, TIM aging and heat pipes.
 
+### GPU product reliability and accountability
+
+- [When GPU specifications became institutional promises: NVIDIA, 2008–2025](case-studies/nvidia/2008-2025-gpu-reliability-and-product-accountability.md) — selected documented incidents across package lifetime, memory/ROP configuration, power connectors, drivers, independent review access and disclosure; comparative first treatment, not a finding of common intent.
+
 ## Post-scaling and speed infrastructure
 
 ### Post-scaling integration
