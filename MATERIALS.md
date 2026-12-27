@@ -8,7 +8,7 @@ Some vanish during manufacture. Some are worn out as process parts. Others remai
 
 All of them can constrain yield, geometry, lifetime, cost, signal integrity, and which architectures can be manufactured.
 
-For the first-pass completion map of this entire manufacturing/materials/reliability line, see [`MANUFACTURING-COMPLETION.md`](MANUFACTURING-COMPLETION.md).
+See the [manufacturing overview](MANUFACTURING.md) for the full track and the [completion map](MANUFACTURING-COMPLETION.md) for its first-pass checklist.
 
 ## Process chemicals and temporary materials
 
@@ -181,6 +181,6 @@ A memory bit can remember alpha radiation from a package filler.
 A board can remember flux residue, drill damage, glass registration, and via geometry.
 A processor can remain electrically correct while its thermal interface slowly gets worse.
 
-The remaining work is archival and specialist deepening, not a missing first-pass spine. See [`MANUFACTURING-COMPLETION.md`](MANUFACTURING-COMPLETION.md).
+The [open questions](MANUFACTURING-COMPLETION.md#what-remains-after-these-completion-passes) cover archival sources, labor and newer process generations.
 
 > **A chip can be the size of a fingernail because an enormous materials civilization learned how to make atoms, molecules, surfaces, interfaces, stresses, contaminants, contacts, laminates and thermal boundaries behave repeatably — and keep behaving for years after the product leaves the factory.**

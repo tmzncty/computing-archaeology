@@ -4,6 +4,8 @@ This track asks what happened after simple planar shrinking stopped being enough
 
 The answer was not one replacement technology. Computing continued scaling by changing transistor geometry, lithography, memory placement, package topology, serial-link signaling, power distribution, and cooling at the same time.
 
+[Manufacturing completion map](MANUFACTURING-COMPLETION.md) · Next track [Speed infrastructure](SPEED.md)
+
 ## Completed first-pass topics
 
 - [x] FinFET: gate control moves from one surface to multiple sides.
@@ -50,18 +52,20 @@ compute power density
 
 ## Runnable experiments
 
-- `experiments/finfet-gate-control/finfet_gate_control.py`
-- `experiments/nanosheet-width/nanosheet_width.py`
-- `experiments/euv-reflection-chain/euv_reflection_chain.py`
-- `experiments/highna-field/highna_field.py`
-- `experiments/hbm-bandwidth-density/hbm_bandwidth_density.py`
-- `experiments/interposer-reach/interposer_reach.py`
-- `experiments/hybrid-bond-pitch/hybrid_bond_pitch.py`
-- `experiments/chiplet-partition/chiplet_partition.py`
-- `experiments/pam4-margin/pam4_margin.py`
-- `experiments/retimer-budget/retimer_budget.py`
-- `experiments/rack-power/rack_power.py`
-- `experiments/coldplate-loop/coldplate_loop.py`
+| Article | Runnable script |
+| --- | --- |
+| [FinFET](docs/semiconductor/why-finfet-wrapped-the-gate-around-the-channel.md) | [`experiments/finfet-gate-control/finfet_gate_control.py`](experiments/finfet-gate-control/finfet_gate_control.py) |
+| [Gate-all-around nanosheets](docs/semiconductor/why-gaa-nanosheets-went-further-than-finfet.md) | [`experiments/nanosheet-width/nanosheet_width.py`](experiments/nanosheet-width/nanosheet_width.py) |
+| [EUV optics](docs/lithography/why-euv-became-a-vacuum-mirror-machine.md) | [`experiments/euv-reflection-chain/euv_reflection_chain.py`](experiments/euv-reflection-chain/euv_reflection_chain.py) |
+| [High-NA EUV](docs/lithography/why-high-na-changed-the-exposure-machine-again.md) | [`experiments/highna-field/highna_field.py`](experiments/highna-field/highna_field.py) |
+| [HBM and TSVs](docs/memory/why-hbm-moved-memory-beside-the-processor.md) | [`experiments/hbm-bandwidth-density/hbm_bandwidth_density.py`](experiments/hbm-bandwidth-density/hbm_bandwidth_density.py) |
+| [Silicon interposers](docs/packaging/why-silicon-interposers-became-system-scale-wiring.md) | [`experiments/interposer-reach/interposer_reach.py`](experiments/interposer-reach/interposer_reach.py) |
+| [Hybrid bonding](docs/packaging/why-hybrid-bonding-blurred-wafer-and-package.md) | [`experiments/hybrid-bond-pitch/hybrid_bond_pitch.py`](experiments/hybrid-bond-pitch/hybrid_bond_pitch.py) |
+| [Chiplets and UCIe](docs/architecture/why-chiplets-needed-a-package-level-standard.md) | [`experiments/chiplet-partition/chiplet_partition.py`](experiments/chiplet-partition/chiplet_partition.py) |
+| [PCIe 6 and PAM4](docs/interconnect/why-pam4-made-error-correction-part-of-the-link.md) | [`experiments/pam4-margin/pam4_margin.py`](experiments/pam4-margin/pam4_margin.py) |
+| [Retimers](docs/interconnect/why-retimers-became-active-channel-infrastructure.md) | [`experiments/retimer-budget/retimer_budget.py`](experiments/retimer-budget/retimer_budget.py) |
+| [48 V rack power](docs/power/why-ai-racks-made-power-delivery-a-geometry-problem.md) | [`experiments/rack-power/rack_power.py`](experiments/rack-power/rack_power.py) |
+| [Cold plates](docs/cooling/why-cold-plates-brought-plumbing-into-the-server.md) | [`experiments/coldplate-loop/coldplate_loop.py`](experiments/coldplate-loop/coldplate_loop.py) |
 
 All experiment numbers are synthetic unless explicitly tied to a historical source. They expose constraint structure; they are not process recipes, link-compliance tools, power designs, or cooling-sizing calculators.
 

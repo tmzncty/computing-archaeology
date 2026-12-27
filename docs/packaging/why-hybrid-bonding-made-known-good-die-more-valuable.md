@@ -29,7 +29,7 @@ Hybrid bonding makes more parallel die-to-die wires practical and reduces interc
 
 ## Experiment
 
-`experiments/hybrid-bond-kge/hybrid_bond_kge.py` compares synthetic pre-bond screening strength against assembled-stack yield and test cost.
+[The screening experiment](../../experiments/hybrid-bond-kgd/hybrid_bond_kgd.py) compares synthetic pre-bond screening strength against assembled-stack yield and test cost.
 
 [^tsmc]: TSMC, “TSMC-SoIC,” https://3dfabric.tsmc.com/chinese/dedicatedFoundry/technology/SoIC.htm
 [^intel]: Intel Foundry, “Get the Facts About Intel Foundry,” https://www.intel.com/content/www/us/en/foundry/library/fact-sheet.html

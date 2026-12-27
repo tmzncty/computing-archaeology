@@ -4,11 +4,11 @@ A computer history that jumps from transistor invention to integrated circuits a
 
 This repository treats manufacturing as a first-class historical track.
 
-Start here:
-
-- [`docs/manufacturing/README.md`](docs/manufacturing/README.md) — manufacturing index;
-- [`MATERIALS.md`](MATERIALS.md) — materials, consumables, interfaces, lifetime and household integration;
-- [`MANUFACTURING-COMPLETION.md`](MANUFACTURING-COMPLETION.md) — explicit first-pass completion checklist so remaining work no longer depends on chat memory.
+- [Manufacturing overview](docs/manufacturing/README.md) and the [first five sets of experiments](docs/manufacturing/README.md#experiments)
+- [Materials, consumables and reliability](MATERIALS.md) and the [materials experiments](MATERIALS.md#runnable-experiments)
+- [Post-scaling integration](POST-SCALING.md) from transistor geometry to rack cooling
+- [Speed infrastructure](SPEED.md) from lithography yield to in-network computation
+- [Completion checklist and open questions](MANUFACTURING-COMPLETION.md)
 
 ## Semiconductor material and wafer fabrication
 
@@ -77,6 +77,7 @@ Reliability history restores time to objects that schematics draw as timeless.
 - [`docs/packaging/why-wire-bonds-failed-in-strange-colors.md`](docs/packaging/why-wire-bonds-failed-in-strange-colors.md)
 - [`docs/packaging/why-flip-chip-shortened-the-interconnect.md`](docs/packaging/why-flip-chip-shortened-the-interconnect.md)
 - [`docs/packaging/why-advanced-packaging-became-architecture.md`](docs/packaging/why-advanced-packaging-became-architecture.md)
+- [`docs/packaging/why-microsd-became-a-stacking-laboratory.md`](docs/packaging/why-microsd-became-a-stacking-laboratory.md)
 - [`docs/packaging/why-moisture-made-plastic-packages-popcorn.md`](docs/packaging/why-moisture-made-plastic-packages-popcorn.md)
 - [`docs/memory/why-alpha-particles-made-packaging-a-memory-problem.md`](docs/memory/why-alpha-particles-made-packaging-a-memory-problem.md)
 
@@ -110,13 +111,13 @@ This is where atomic-scale manufacturing finally meets the machine a user can to
 - [`docs/references/deposition-and-interconnect-field-set.md`](docs/references/deposition-and-interconnect-field-set.md)
 - [`docs/references/interfaces-to-home-field-set.md`](docs/references/interfaces-to-home-field-set.md)
 - [`docs/references/manufacturing-completion-field-set.md`](docs/references/manufacturing-completion-field-set.md)
+- [`docs/references/post-scaling-field-set.md`](docs/references/post-scaling-field-set.md)
+- [`docs/references/speed-infrastructure-field-set.md`](docs/references/speed-infrastructure-field-set.md)
 
 ## Status
 
 The manufacturing/materials/reliability track is now **first-pass structurally complete** according to [`MANUFACTURING-COMPLETION.md`](MANUFACTURING-COMPLETION.md).
 
-The remaining work is source deepening and later-generation extension rather than missing conceptual foundation.
-
-The experiment suite now targets **101 runnable experiments** spanning mechanical calculation, relays, memory media, cards, terminals, buses, semiconductor manufacturing, facilities, materials, process control, packaging, PCB electrochemistry, device aging, connectors, cooling, and high-speed board physics.
+The [open questions](MANUFACTURING-COMPLETION.md#what-remains-after-these-completion-passes) cover primary sources, labor and later process generations. See the [repository index](INDEX.md) for the current experiment count across all tracks.
 
 > **A billion-transistor processor is not only a triumph of logic design. It is evidence that an enormous manufacturing civilization learned to purify matter, place atoms, reproduce patterns, manage defects, manufacture an artificial environment, preserve interfaces, and keep the whole object reliable long enough to become ordinary.**

@@ -16,6 +16,9 @@ It does mean that the conceptual gaps repeatedly identified in this research thr
 
 ## Completed foundation
 
+- [Manufacturing articles](MANUFACTURING.md) and [experiments](docs/manufacturing/README.md#experiments)
+- [Materials and reliability articles](MATERIALS.md) and [experiments](MATERIALS.md#runnable-experiments)
+
 - [x] semiconductor purity / crystal growth / wafer scaling
 - [x] planar process / oxidation / diffusion / lithography
 - [x] mask making / overlay / step-and-repeat
