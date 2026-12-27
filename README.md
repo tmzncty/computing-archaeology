@@ -4,11 +4,7 @@
 
 `computing-archaeology` is an experimental history of computing: a repository for reconstructing **why computers became what they are** through material constraints, forgotten technologies, institutional choices, failed designs, labor, maintenance, standards, compatibility, and small runnable experiments.
 
-A normal timeline asks:
-
-> What was invented, by whom, and when?
-
-This repository asks:
+[Research tree](INDEX.md) · [Reading paths](#reading-paths) · [Run an experiment](#runnable-archaeology) · [Open questions](AUDIT.md)
 
 > What could engineers actually build at the time?  
 > Which constraints made one design reasonable and another absurd?  
@@ -16,49 +12,31 @@ This repository asks:
 > Which successful technologies became so ordinary that their machinery and labor disappeared from memory?  
 > Which old decisions survive today as compatibility, infrastructure, or manufacturing practice?
 
-The goal is not to replace conventional computer history. It is to put **engineering pressure back into history**.
+## Explore the research tree
 
-## Read the repository in layers
+[**Open the full tree**](INDEX.md) to find a study, its experiment and the available source guides. Each study has one home in the tree. The reading paths below cross branches to compare how different machines handled the same constraint.
 
-The repository is now large enough that this README is intentionally a map, not a complete table of contents.
+| Start with a question | Follow this branch |
+|---|---|
+| How do gears, switches and wires carry out an instruction? | [Computing machinery](INDEX.md#computing-machinery) |
+| When does waiting for data shape the program? | [Memory and storage](INDEX.md#memory-and-storage) |
+| Who submits the work, gets the answer and recovers a failed job? | [People and shared systems](INDEX.md#people-and-shared-systems) |
+| Which jobs stay on the CPU and which move into a peripheral? | [Personal computers and peripherals](INDEX.md#personal-computers-and-peripherals) |
+| What makes a design repeatable across a wafer? | [Making chips](INDEX.md#making-chips) |
+| What else must a factory control before a good die comes out? | [Materials and facilities](INDEX.md#materials-and-facilities) |
+| How does a working chip become a working machine and what fails later? | [Packaging and reliability](INDEX.md#packaging-and-reliability) |
+| Where does the next performance limit appear? | [Scaling beyond the die](INDEX.md#scaling-beyond-the-die) |
 
-- [`INDEX.md`](INDEX.md) — **current repository map**: where each major research track lives.
-- [`AUDIT.md`](AUDIT.md) — **current coverage audit**: what is still genuinely missing versus what merely needs deeper sources.
-- [`ROADMAP.md`](ROADMAP.md) — the original problem-oriented excavation plan.
-- [`MANUFACTURING-COMPLETION.md`](MANUFACTURING-COMPLETION.md) — manufacturing/material/reliability completion map.
+## Reading paths
 
-### Historical computing foundations
+- **Who does the work?** Start with [System/360 channels](docs/io/why-channel-programs-needed-completion-status.md). Compare a [floppy drive solving eight queens](docs/io/eight-queens-in-a-1541.md) with a [switch combining results from many machines](docs/networking/why-ai-networks-started-computing-the-collective.md). What data still have to return to the host?
+- **When does parallel work pay?** Follow [the seven C64 and 1541 studies](INDEX.md#commodore-1541-as-a-second-computer), or compare [one picture](docs/io/painting-mandelbrot-with-four-1541s.md) with [64 generations of Life](docs/io/can-a-glider-cross-a-serial-cable.md). In emulation the four drives speed up one program and slow down the other.
+- **Why does a disk driver care about midnight?** Follow [the PC timer](docs/architecture/why-the-floppy-driver-kept-the-date.md) into [media changes](docs/memory/why-a-matching-floppy-serial-meant-unknown.md), then look at [the DMA boundary](docs/architecture/why-floppy-dma-stopped-at-64k.md) that can interrupt a single transfer.
+- **What survives a change of medium?** Follow [eighty columns](docs/interaction/why-eighty-columns-survived.md) into [terminal control characters](docs/standards/why-text-is-full-of-device-fossils.md) and [VT100 behavior](docs/interaction/why-the-vt100-still-lives-in-your-terminal.md). Look for what the next machine had to keep accepting.
+- **How far must a bit travel?** Compare [rotating drums](docs/memory/why-drum-memory-made-programmers-wait.md), [DRAM arrays](docs/memory/why-semiconductor-ram-became-a-hierarchy.md), [stacked memory](docs/memory/why-hbm-moved-memory-beside-the-processor.md) and [silicon interposers](docs/packaging/why-silicon-interposers-became-system-scale-wiring.md). At each step, find the physical distance or wait that still matters.
+- **What sets a processor's price?** Begin with [the 6502](docs/architecture/why-the-6502-was-designed-backward-from-price.md), then follow [wafer yield](docs/semiconductor/why-yield-is-an-architectural-constraint.md), [probe and burn-in](docs/manufacturing/why-probe-and-burn-in-screened-a-population.md) and [the cost of stacking a bad die](docs/packaging/why-hybrid-bonding-made-known-good-die-more-valuable.md).
 
-Start with:
-
-- [`docs/mechanical/`](docs/mechanical/) — mechanical arithmetic and carry;
-- [`docs/electromechanical/`](docs/electromechanical/) — relays and switching;
-- [`docs/electronic/`](docs/electronic/) — vacuum-tube electronics;
-- [`docs/memory/`](docs/memory/) — delay lines, CRT memory, drums, core, tape, disk, [floppy sector order](docs/memory/why-floppy-sector-zero-could-mean-one.md), [floppy media checks](docs/memory/why-a-matching-floppy-serial-meant-unknown.md) and later memory infrastructure;
-- [`docs/interaction/`](docs/interaction/) — punched media, batch, teletypes, bootstraps, terminals, [ZX81 display files](docs/interaction/what-did-a-blank-line-save-on-the-zx81.md) and [the Apple II bell](docs/interaction/what-did-the-apple-ii-bell-return.md);
-- [`docs/io/`](docs/io/) — System/360 channel programs, HASP printer recovery, IBM PC serial I/O, [Commodore 1541 directories](docs/io/why-list-4-missed-five-commodore-files.md), [eight queens on the drive](docs/io/eight-queens-in-a-1541.md), [C64–1541 cooperation](docs/io/when-the-c64-waited-for-its-drive.md), [two drives on one bus](docs/io/how-two-1541s-heard-one-command.md), [four drives sharing a search](docs/io/could-a-c64-keep-four-drives-busy.md), [a Mandelbrot picture](docs/io/painting-mandelbrot-with-four-1541s.md) and [gliders crossing a serial cable](docs/io/can-a-glider-cross-a-serial-cable.md);
-- [`case-studies/`](case-studies/) — ENIAC, CTSS, Multics and other machine/system transitions;
-- [`docs/architecture/`](docs/architecture/) — words, bytes, buses, [AT error beeps](docs/architecture/how-the-at-timed-its-own-error-beep.md), [floppy motor timing](docs/architecture/how-long-did-ibm-wait-for-a-floppy-motor.md), [floppy DMA](docs/architecture/why-floppy-dma-stopped-at-64k.md), [IBM PC timekeeping](docs/architecture/why-the-floppy-driver-kept-the-date.md), microprocessor economics and package-level architecture;
-- [`docs/standards/`](docs/standards/) — compatibility fossils.
-
-### Manufacturing civilization
-
-The project now treats manufacturing as part of computer architecture rather than backstage trivia.
-
-- [`MANUFACTURING.md`](MANUFACTURING.md) — semiconductor manufacturing, fab automation, test and facility infrastructure.
-- [`MATERIALS.md`](MATERIALS.md) — process chemicals, photoresist, CMP, thin-film sources, hidden metals, polymers, PCB/package materials and thermal interfaces.
-- [`docs/semiconductor/`](docs/semiconductor/) — silicon platform, wafer/process evolution and advanced transistor geometry.
-- [`docs/facilities/`](docs/facilities/) — UPW, clean air, gases, vacuum, vibration, ESD and abatement.
-- [`docs/packaging/`](docs/packaging/) — packages, wire bonds, flip-chip, underfill, interposers and hybrid bonding.
-- [`docs/pcb/`](docs/pcb/) — printed wiring, material stacks, microvias, electrochemistry and high-speed board constraints.
-- [`docs/reliability/`](docs/reliability/) — wear-out mechanisms that restore time to apparently static schematics.
-
-### Post-scaling systems
-
-When planar shrinking stopped carrying the whole performance burden, formerly external infrastructure became architecture.
-
-- [`POST-SCALING.md`](POST-SCALING.md) — FinFET/GAA, EUV/High-NA, HBM, interposers, hybrid bonding, chiplets, PAM4/FEC, retimers, rack power and liquid cooling.
-- [`SPEED.md`](SPEED.md) — EUV stochastic yield, backside power, CFET, HBM4, CPO, 224G/448G channels, 800 VDC, coolant chemistry and in-network collective offload.
+For a deeper pass, the [manufacturing](MANUFACTURING.md) and [materials](MATERIALS.md) guides follow production. The [post-scaling](POST-SCALING.md) and [speed](SPEED.md) guides follow performance into interconnects, power and cooling. The [completion map](MANUFACTURING-COMPLETION.md) records how far the evidence goes.
 
 ## The method
 
@@ -68,57 +46,30 @@ Every substantial article must distinguish three layers:
 2. **Engineering reconstruction** — what follows when reasoning from period components, costs, speeds, manufacturing limits, interfaces and operational needs.
 3. **Experiment** — a simulation, replica, program, paper exercise or physical demonstration that exposes one constraint.
 
-These layers must not be silently mixed. A plausible reconstruction is not automatically a historical fact, and a modern experiment does not prove historical intent.
+These layers must not be silently mixed. A reconstruction needs explicit assumptions. Historical intent requires documentary evidence.
 
 See [`docs/methodology/constraint-first-history.md`](docs/methodology/constraint-first-history.md) and [`AGENTS.md`](AGENTS.md).
 
 ## Runnable archaeology
 
-The repository currently contains **144 runnable synthetic constraint experiments**.
+The [experiment runner](tools/run_experiments.py) discovers one Python entry point in each [experiment directory](experiments/). To run a single example from the repository root, try [sharing a serial bus](experiments/1541-life/).
 
-They are intentionally small and usually dependency-free. The point is not to cosmetically imitate old machinery; it is to make a historical constraint visible:
-
-```text
-mechanical carry
-    -> propagation and load
-
-rotating memory
-    -> waiting becomes address geometry
-
-slow terminals
-    -> bandwidth becomes user-interface design
-
-die area
-    -> yield becomes product economics
-
-lithography / process stack
-    -> small per-step errors accumulate
-
-package / PCB / connectors
-    -> hidden interfaces become reliability limits
-
-HBM / chiplets / retimers
-    -> distance becomes architecture
-
-rack power / liquid cooling
-    -> the building starts participating in computation
+```bash
+python experiments/1541-life/life.py
 ```
 
-All experiment parameters are synthetic unless explicitly tied to historical evidence. They are not process recipes, qualification methods, compliance tools, safety calculations, or commercial performance forecasts.
+That command compares two ways to handle boundaries in Life and checks saved timings. The [VICE instructions](experiments/1541-life/README.md#reproduce-the-measurements-and-animations) explain how to take fresh measurements. Other exercises use synthetic parameters to illustrate a constraint. Check the evidence and assumptions in each study before interpreting a number.
 
-Implementations live under [`experiments/`](experiments/). CI checks internal Markdown links, compiles experiment sources, and runs the experiment suites.
-
-To run the same link validation locally, install its exact, hash-pinned parser
-dependencies before invoking the checker:
+To run the repository checks with Python 3.11, use
 
 ```bash
 python -m pip install --require-hashes -r tools/requirements.txt
 python tools/check_internal_links.py
+python -m unittest discover -s tests
+python tools/run_experiments.py
 ```
 
-The checker parses rendered CommonMark plus GFM tables, footnotes, and extended
-autolinks; it does not treat Markdown-looking text inside code, raw HTML, or a
-bare URL as a repository link.
+The internal link checker reads rendered Markdown links, including links in tables and footnotes. The index test checks that new studies, source guides and runnable examples remain discoverable.
 
 ## Six recurring patterns
 
@@ -146,20 +97,15 @@ The more reliable something becomes, the less history notices it. Core weavers, 
 
 Once transistor switching improves, memory, interconnect, power, cooling, lithography statistics, package distance, rack distribution or network collectives become the next wait to eliminate.
 
-## Current priority: repair the missing middle
+## Next research questions
 
-The repository is now exceptionally deep in semiconductor manufacturing and modern accelerator infrastructure, but several central historical bridges remain thin.
+The [roadmap](ROADMAP.md) describes the research questions and milestones. The [coverage audit](AUDIT.md) separates three kinds of work.
 
-The highest-priority missing first treatments are summarized in [`AUDIT.md`](AUDIT.md):
-
-1. **etch / plasma / RIE, epitaxy, anneal and process metrology**;
-2. **deeper primary-source histories of SRAM, FPM/EDO, EEPROM and Flash controllers**;
-3. **ordinary computer power supplies, VRMs, passives and clock distribution**;
-4. **channel implementations, print-room practice, Bell modems, serial drivers and disk geometry**;
-5. **the S-100 -> IBM PC/ISA/BIOS compatibility stack**;
-6. **packet switching -> Ethernet -> TCP/IP -> routing/DNS/NIC evolution**.
-
-Future work should prefer coherent field sets that close these dependency chains rather than adding isolated modern curiosities.
+| Kind of work | Examples |
+|---|---|
+| Write a first dedicated study | Selective etching, ordinary computer power supplies, clock distribution and packet networks |
+| Connect existing cases | Trace the path from S-100 to PC expansion, or connect serial drivers, modems and access networks |
+| Deepen the evidence | Look for period documentation of SRAM cells, FPM/EDO timing and Flash controllers |
 
 ## Source and labor policy
 
