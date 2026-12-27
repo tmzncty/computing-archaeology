@@ -116,6 +116,8 @@ A caller following the documented bit test would treat the first and last April 
 
 The [IBM printer case](when-one-page-meant-a-whole-data-set.md) follows a similar question in the other direction, from a completed transfer to a sheet of paper. Here the ambiguity begins before the transfer.
 
+The same pair of ROMs underlies [Why the floppy driver had to keep the date](../architecture/why-the-floppy-driver-kept-the-date.md). There the two revisions agree, and the outcome depends on which program reads a status byte first.
+
 ## Sources
 
 [^cables]: Frank da Cruz, Kermit Project, Columbia University, [“Serial Port and Modem Cables,” especially Figure II-6](https://www.columbia.edu/kermit/cable.html#x4), November 28, 2006. A later practitioner's guide to wiring alternatives.

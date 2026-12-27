@@ -75,6 +75,7 @@ Start in [`docs/interaction/`](docs/interaction/) and [`case-studies/`](case-stu
 - low-cost 6502 economics;
 - ASCII/EBCDIC/device control fossils.
 
+- [Why the floppy driver had to keep the date](docs/architecture/why-the-floppy-driver-kept-the-date.md) — IBM PC timer wiring, BIOS rollover and MS-DOS media checks. [Midnight experiment](experiments/pc-midnight/) · [Manual and source comparison](docs/references/pc-midnight-source-map.md)
 - [After commercial exit: DEC Alpha, Shenwei and the survival of architecture](docs/architecture/alpha-and-shenwei-after-commercial-exit.md) — early Alpha-related reporting, SW1600/SW26010, public software traces and the 2026 Inkbox preservation lead; instruction-level genealogy and hardware reproduction remain open.
 
 Start in [`docs/architecture/`](docs/architecture/) and [`docs/standards/`](docs/standards/).
@@ -186,7 +187,7 @@ Coverage includes wire bonding, flip-chip, multidie packaging, hybrid bonding, m
 
 ## Experiments
 
-The repository currently contains **129 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
+The repository currently contains **130 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
 
 Do not treat experiment values as historical measurements unless a specific experiment explicitly says otherwise. Their purpose is to expose mechanism and tradeoff structure.
 

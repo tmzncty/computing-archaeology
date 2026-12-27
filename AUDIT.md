@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **129 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **130 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -95,9 +95,9 @@ Missing first treatments:
 
 **Why this is P0:** every logic family assumes a power-distribution system that the architecture diagram usually erases.
 
-### P0-D — Clock and timing infrastructure is missing
+### P0-D — Clock and timing infrastructure
 
-The repository discusses speed but has little history of how machines manufacture a shared notion of time.
+[IBM PC timekeeping](docs/architecture/why-the-floppy-driver-kept-the-date.md) follows a crystal-derived clock through the 8253 to refresh requests, BIOS ticks and MS-DOS date handling. The [experiment](experiments/pc-midnight/) reproduces the rollover boundary. Oscillator design and clock distribution remain open.
 
 Missing first treatments:
 
@@ -178,15 +178,15 @@ Still missing:
 
 ### P1-D — The personal-computer compatibility stack
 
-The repository has PDP-8, UNIBUS and 6502, but the path into the commodity PC remains thin.
+Two PC BIOS case studies cover [serial status](docs/io/why-the-first-pc-could-miss-a-serial-timeout.md) and [timer and date compatibility](docs/architecture/why-the-floppy-driver-kept-the-date.md). The [clock source map](docs/references/pc-midnight-source-map.md) compares the board drawing, firmware and DOS consumers.
 
 Missing first treatments:
 
 - Intel 4004 / 8008 / 8080 and Z80;
 - Altair and the S-100 bus;
 - IBM PC bus -> ISA;
-- BIOS as compatibility contract;
-- DMA/PIC/PIT support chips;
+- BIOS compatibility across vendors and machine generations;
+- DMA and interrupt controller programming beyond the timer and refresh paths;
 - PC/AT keyboard controller;
 - A20 gate;
 - conventional/expanded/extended memory constraints;
