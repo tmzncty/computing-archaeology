@@ -102,6 +102,8 @@ The 544-byte transfer also shows how little storage the drive needs to devote to
 
 Commodore could show a directory using a command the computer already had for displaying programs. The drive supplied the layout, BASIC supplied the numbers and the host rebuilt the links. The arrangement worked even when several files had the same size. Asking for a single numbered line exposes the one expectation the drive left unmet. The disk has its own order.
 
+One of the five missing files, `DISK ADDR CHANGE`, shows how to write to the drive’s own RAM. [Eight queens in a floppy drive](eight-queens-in-a-1541.md) follows that command into the 1541.
+
 ## Sources
 
 [^drive]: Commodore, *VIC-1541 Single Drive Floppy Disk User's Manual*, P/N 1540031-02, [p. 5, specifications](https://www.commodore.ca/wp-content/uploads/2018/11/commodore_vic_1541_floppy_drive_users_manual.pdf#page=8), and Gerald Neufeld, *1541 User's Guide*, Datamost, 1984, [pp. 328–329, file manager and controller](https://datassette.s3.us-west-004.backblazeb2.com/manuais/1541_users_guide.pdf#page=328).
