@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="644" viewBox="0 0 1000 644" role="img" aria-labelledby="title desc">
+  <title id="title">Two empty rows divide the board into 45 jobs</title>
+  <desc id="desc">Rows are numbered from one to ten. Each tile shows how many boards have exactly those two rows empty. Each machine receives every fifth tile. Rows 1 and 2 give 92 solutions. Rows 5 and 6 give 308.</desc>
+  <rect width="1000" height="644" rx="12" fill="#102637"/>
+  <g font-family="sans-serif" text-anchor="middle">
+    <text x="516" y="40" font-size="21" font-weight="bold" fill="#f6f5e9">Second empty row</text>
+    <text transform="translate(33 338) rotate(-90)" font-size="21" font-weight="bold" fill="#f6f5e9">First empty row</text>
+    <g font-size="19" fill="#bcd6e1">
+      <text x="151" y="78">2</text><text x="77" y="126">1</text>
+      <text x="247" y="78">3</text><text x="77" y="186">2</text>
+      <text x="343" y="78">4</text><text x="77" y="246">3</text>
+      <text x="439" y="78">5</text><text x="77" y="306">4</text>
+      <text x="535" y="78">6</text><text x="77" y="366">5</text>
+      <text x="631" y="78">7</text><text x="77" y="426">6</text>
+      <text x="727" y="78">8</text><text x="77" y="486">7</text>
+      <text x="823" y="78">9</text><text x="77" y="546">8</text>
+      <text x="919" y="78">10</text><text x="77" y="606">9</text>
+    </g>
+    <g font-family="monospace" font-size="22" font-weight="bold" fill="#102637">
+      <g transform="translate(106 94)"><rect width="90" height="54" rx="5" fill="#7bd6c4"/><text x="45" y="26">92</text><text x="45" y="45" font-size="14" font-weight="normal">D8</text></g>
+      <g transform="translate(202 94)"><rect width="90" height="54" rx="5" fill="#f7c48a"/><text x="45" y="26">106</text><text x="45" y="45" font-size="14" font-weight="normal">D9</text></g>
+      <g transform="translate(298 94)"><rect width="90" height="54" rx="5" fill="#c8b3f0"/><text x="45" y="26">144</text><text x="45" y="45" font-size="14" font-weight="normal">D10</text></g>
+      <g transform="translate(394 94)"><rect width="90" height="54" rx="5" fill="#91c9fa"/><text x="45" y="26">118</text><text x="45" y="45" font-size="14" font-weight="normal">D11</text></g>
+      <g transform="translate(490 94)"><rect width="90" height="54" rx="5" fill="#f4ecb7"/><text x="45" y="26">146</text><text x="45" y="45" font-size="14" font-weight="normal">C64</text></g>
+      <g transform="translate(586 94)"><rect width="90" height="54" rx="5" fill="#7bd6c4"/><text x="45" y="26">118</text><text x="45" y="45" font-size="14" font-weight="normal">D8</text></g>
+      <g transform="translate(682 94)"><rect width="90" height="54" rx="5" fill="#f7c48a"/><text x="45" y="26">144</text><text x="45" y="45" font-size="14" font-weight="normal">D9</text></g>
+      <g transform="translate(778 94)"><rect width="90" height="54" rx="5" fill="#c8b3f0"/><text x="45" y="26">106</text><text x="45" y="45" font-size="14" font-weight="normal">D10</text></g>
+      <g transform="translate(874 94)"><rect width="90" height="54" rx="5" fill="#91c9fa"/><text x="45" y="26">92</text><text x="45" y="45" font-size="14" font-weight="normal">D11</text></g>
+      <g transform="translate(202 154)"><rect width="90" height="54" rx="5" fill="#f4ecb7"/><text x="45" y="26">110</text><text x="45" y="45" font-size="14" font-weight="normal">C64</text></g>
+      <g transform="translate(298 154)"><rect width="90" height="54" rx="5" fill="#7bd6c4"/><text x="45" y="26">174</text><text x="45" y="45" font-size="14" font-weight="normal">D8</text></g>
+      <g transform="translate(394 154)"><rect width="90" height="54" rx="5" fill="#f7c48a"/><text x="45" y="26">214</text><text x="45" y="45" font-size="14" font-weight="normal">D9</text></g>
+      <g transform="translate(490 154)"><rect width="90" height="54" rx="5" fill="#c8b3f0"/><text x="45" y="26">134</text><text x="45" y="45" font-size="14" font-weight="normal">D10</text></g>
+      <g transform="translate(586 154)"><rect width="90" height="54" rx="5" fill="#91c9fa"/><text x="45" y="26">176</text><text x="45" y="45" font-size="14" font-weight="normal">D11</text></g>
+      <g transform="translate(682 154)"><rect width="90" height="54" rx="5" fill="#f4ecb7"/><text x="45" y="26">114</text><text x="45" y="45" font-size="14" font-weight="normal">C64</text></g>
+      <g transform="translate(778 154)"><rect width="90" height="54" rx="5" fill="#7bd6c4"/><text x="45" y="26">154</text><text x="45" y="45" font-size="14" font-weight="normal">D8</text></g>
+      <g transform="translate(874 154)"><rect width="90" height="54" rx="5" fill="#f7c48a"/><text x="45" y="26">106</text><text x="45" y="45" font-size="14" font-weight="normal">D9</text></g>
+      <g transform="translate(298 214)"><rect width="90" height="54" rx="5" fill="#c8b3f0"/><text x="45" y="26">300</text><text x="45" y="45" font-size="14" font-weight="normal">D10</text></g>
+      <g transform="translate(394 214)"><rect width="90" height="54" rx="5" fill="#91c9fa"/><text x="45" y="26">194</text><text x="45" y="45" font-size="14" font-weight="normal">D11</text></g>
+      <g transform="translate(490 214)"><rect width="90" height="54" rx="5" fill="#f4ecb7"/><text x="45" y="26">236</text><text x="45" y="45" font-size="14" font-weight="normal">C64</text></g>
+      <g transform="translate(586 214)"><rect width="90" height="54" rx="5" fill="#7bd6c4"/><text x="45" y="26">228</text><text x="45" y="45" font-size="14" font-weight="normal">D8</text></g>
+      <g transform="translate(682 214)"><rect width="90" height="54" rx="5" fill="#f7c48a"/><text x="45" y="26">224</text><text x="45" y="45" font-size="14" font-weight="normal">D9</text></g>
+      <g transform="translate(778 214)"><rect width="90" height="54" rx="5" fill="#c8b3f0"/><text x="45" y="26">114</text><text x="45" y="45" font-size="14" font-weight="normal">D10</text></g>
+      <g transform="translate(874 214)"><rect width="90" height="54" rx="5" fill="#91c9fa"/><text x="45" y="26">144</text><text x="45" y="45" font-size="14" font-weight="normal">D11</text></g>
+      <g transform="translate(394 274)"><rect width="90" height="54" rx="5" fill="#f4ecb7"/><text x="45" y="26">284</text><text x="45" y="45" font-size="14" font-weight="normal">C64</text></g>
+      <g transform="translate(490 274)"><rect width="90" height="54" rx="5" fill="#7bd6c4"/><text x="45" y="26">244</text><text x="45" y="45" font-size="14" font-weight="normal">D8</text></g>
+      <g transform="translate(586 274)"><rect width="90" height="54" rx="5" fill="#f7c48a"/><text x="45" y="26">286</text><text x="45" y="45" font-size="14" font-weight="normal">D9</text></g>
+      <g transform="translate(682 274)"><rect width="90" height="54" rx="5" fill="#c8b3f0"/><text x="45" y="26">228</text><text x="45" y="45" font-size="14" font-weight="normal">D10</text></g>
+      <g transform="translate(778 274)"><rect width="90" height="54" rx="5" fill="#91c9fa"/><text x="45" y="26">176</text><text x="45" y="45" font-size="14" font-weight="normal">D11</text></g>
+      <g transform="translate(874 274)"><rect width="90" height="54" rx="5" fill="#f4ecb7"/><text x="45" y="26">118</text><text x="45" y="45" font-size="14" font-weight="normal">C64</text></g>
+      <g transform="translate(490 334)"><rect width="90" height="54" rx="5" fill="#7bd6c4"/><text x="45" y="26">308</text><text x="45" y="45" font-size="14" font-weight="normal">D8</text></g>
+      <g transform="translate(586 334)"><rect width="90" height="54" rx="5" fill="#f7c48a"/><text x="45" y="26">244</text><text x="45" y="45" font-size="14" font-weight="normal">D9</text></g>
+      <g transform="translate(682 334)"><rect width="90" height="54" rx="5" fill="#c8b3f0"/><text x="45" y="26">236</text><text x="45" y="45" font-size="14" font-weight="normal">D10</text></g>
+      <g transform="translate(778 334)"><rect width="90" height="54" rx="5" fill="#91c9fa"/><text x="45" y="26">134</text><text x="45" y="45" font-size="14" font-weight="normal">D11</text></g>
+      <g transform="translate(874 334)"><rect width="90" height="54" rx="5" fill="#f4ecb7"/><text x="45" y="26">146</text><text x="45" y="45" font-size="14" font-weight="normal">C64</text></g>
+      <g transform="translate(586 394)"><rect width="90" height="54" rx="5" fill="#7bd6c4"/><text x="45" y="26">284</text><text x="45" y="45" font-size="14" font-weight="normal">D8</text></g>
+      <g transform="translate(682 394)"><rect width="90" height="54" rx="5" fill="#f7c48a"/><text x="45" y="26">194</text><text x="45" y="45" font-size="14" font-weight="normal">D9</text></g>
+      <g transform="translate(778 394)"><rect width="90" height="54" rx="5" fill="#c8b3f0"/><text x="45" y="26">214</text><text x="45" y="45" font-size="14" font-weight="normal">D10</text></g>
+      <g transform="translate(874 394)"><rect width="90" height="54" rx="5" fill="#91c9fa"/><text x="45" y="26">118</text><text x="45" y="45" font-size="14" font-weight="normal">D11</text></g>
+      <g transform="translate(682 454)"><rect width="90" height="54" rx="5" fill="#f4ecb7"/><text x="45" y="26">300</text><text x="45" y="45" font-size="14" font-weight="normal">C64</text></g>
+      <g transform="translate(778 454)"><rect width="90" height="54" rx="5" fill="#7bd6c4"/><text x="45" y="26">174</text><text x="45" y="45" font-size="14" font-weight="normal">D8</text></g>
+      <g transform="translate(874 454)"><rect width="90" height="54" rx="5" fill="#f7c48a"/><text x="45" y="26">144</text><text x="45" y="45" font-size="14" font-weight="normal">D9</text></g>
+      <g transform="translate(778 514)"><rect width="90" height="54" rx="5" fill="#c8b3f0"/><text x="45" y="26">110</text><text x="45" y="45" font-size="14" font-weight="normal">D10</text></g>
+      <g transform="translate(874 514)"><rect width="90" height="54" rx="5" fill="#91c9fa"/><text x="45" y="26">106</text><text x="45" y="45" font-size="14" font-weight="normal">D11</text></g>
+      <g transform="translate(874 574)"><rect width="90" height="54" rx="5" fill="#f4ecb7"/><text x="45" y="26">92</text><text x="45" y="45" font-size="14" font-weight="normal">C64</text></g>
+    </g>
+    <g text-anchor="start" fill="#f6f5e9">
+      <text x="128" y="366" font-size="24" font-weight="bold">Nine jobs each</text>
+      <text x="128" y="395" font-size="17" fill="#bcd6e1">Solutions by processor</text>
+      <text x="128" y="429" font-size="17">Drive 8</text><rect x="214" y="415" width="161.5" height="16" rx="3" fill="#7bd6c4"/><text x="400" y="429" font-family="monospace" font-size="18">1,776</text>
+      <text x="128" y="465" font-size="17">Drive 9</text><rect x="214" y="451" width="151.1" height="16" rx="3" fill="#f7c48a"/><text x="400" y="465" font-family="monospace" font-size="18">1,662</text>
+      <text x="128" y="501" font-size="17">Drive 10</text><rect x="214" y="487" width="144.2" height="16" rx="3" fill="#c8b3f0"/><text x="400" y="501" font-family="monospace" font-size="18">1,586</text>
+      <text x="128" y="537" font-size="17">Drive 11</text><rect x="214" y="523" width="114.4" height="16" rx="3" fill="#91c9fa"/><text x="400" y="537" font-family="monospace" font-size="18">1,258</text>
+      <text x="128" y="573" font-size="17">C64</text><rect x="214" y="559" width="140.5" height="16" rx="3" fill="#f4ecb7"/><text x="400" y="573" font-family="monospace" font-size="18">1,546</text>
+    </g>
+  </g>
+</svg>

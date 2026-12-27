@@ -109,64 +109,7 @@ failure:ldx #error-texts
 
 ; Give device 9 the same listener byte as 8, leaving the talk byte alone.
 alias:  lda #9
-        jsr send
-        ldx #0
-loop:   txa
-        pha
-        lda packet,x
-        jsr CIOUT
-        pla
-        tax
-        inx
-        cpx #7
-        bne loop
-        jmp UNLSN
-packet: .byte "M-W",$77,0,1,$28
-
-upload: sta device
-        lda #0
-        sta offset
-chunk:  lda device
-        jsr send
-        lda #'M'
-        jsr CIOUT
-        lda #'-'
-        jsr CIOUT
-        lda #'W'
-        jsr CIOUT
-        lda offset
-        jsr CIOUT
-        lda #5
-        jsr CIOUT
-        lda #<__DRIVE_SIZE__
-        sec
-        sbc offset
-        cmp #32
-        bcc size_ok
-        lda #32
-size_ok:sta remaining
-        jsr CIOUT
-copy:   ldx offset
-        lda __DRIVE_LOAD__,x
-        jsr CIOUT
-        inc offset
-        dec remaining
-        bne copy
-        jsr UNLSN
-        lda offset
-        cmp #<__DRIVE_SIZE__
-        bcc chunk
-        rts
-
-send:   jsr LISTEN
-        lda #$6f
-        jmp SECOND
-start:  jsr send
-        lda #'U'
-        jsr CIOUT
-        lda #'3'
-        jsr CIOUT
-        jmp UNLSN
+.include "broadcast.inc"
 
 result: sta device
         lda #0

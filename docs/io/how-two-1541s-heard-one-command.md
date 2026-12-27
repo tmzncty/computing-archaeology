@@ -108,6 +108,8 @@ The machine that delayed a command for drive 9 was drive 8. The signal that aske
 
 Neufeld's warning gave us a way around that wait. For the few moments when both drives needed the same information, we let them answer to the same name. We saved the other byte of each name so they could tell themselves apart again.
 
+[What if we added two more drives and two more rows to the board?](could-a-c64-keep-four-drives-busy.md)
+
 ## Sources
 
 [^neufeld]: Gerald Neufeld, *1541 User's Guide*, Datamost, 1984, [pp. 95–96, changing the device number temporarily](https://datassette.s3.us-west-004.backblazeb2.com/manuais/1541_users_guide.pdf#page=95).
