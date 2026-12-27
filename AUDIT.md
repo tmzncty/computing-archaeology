@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **140 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **141 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -193,6 +193,8 @@ PC BIOS case studies cover [serial status](docs/io/why-the-first-pc-could-miss-a
 [Eight queens in a floppy drive](docs/io/eight-queens-in-a-1541.md) follows the 1541 command interpreter into a new [one-page 6502 program](experiments/1541-queens/). The trace assumes exclusive use of one buffer and omits interrupts and serial timing.
 
 [Sharing eight queens between a C64 and its 1541](docs/io/when-the-c64-waited-for-its-drive.md) adds a [VICE serial-bus experiment](experiments/1541-team/) with interrupts, host timing and an early read request. Physical timing remains open.
+
+[Two 1541s sharing a command](docs/io/how-two-1541s-heard-one-command.md) tests [three ways of launching work](experiments/1541-pair/) on a shared serial bus. The results cover two emulated drives with the same DOS revision.
 
 [Floppy motor startup](docs/architecture/how-long-did-ibm-wait-for-a-floppy-motor.md) compares the published retry advice and minimum waits with [five IBM ROM traces](experiments/floppy-motor-wait/). This covers firmware policy and shared shutdown timing. Physical acceleration, retries on real media and other vendors remain open.
 
