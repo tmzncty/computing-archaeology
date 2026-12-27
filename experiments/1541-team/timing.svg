@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="334" viewBox="0 0 980 334" role="img" aria-labelledby="title desc">
+  <title id="title">When does the 1541 earn back the upload?</title>
+  <desc id="desc">Each mark ends another complete eight queens search. The C64 alone leads after one and two runs. With one upload, the two machines finish three runs in 662,886 C64 cycles against 734,503 for the C64 alone.</desc>
+  <rect width="980" height="334" rx="12" fill="#102637"/>
+  <g font-family="sans-serif" font-size="17" fill="#f6f5e9">
+    <text x="28" y="39" font-size="23" font-weight="bold">Three searches, one upload</text>
+    <text x="946" y="39" text-anchor="end" fill="#bcd6e1">Elapsed C64 cycles in thousands</text>
+    <g transform="translate(144 0)">
+      <path d="M0 79v192M100 79v192M200 79v192M300 79v192M400 79v192M500 79v192M600 79v192M700 79v192M800 79v192" stroke="#385167"/>
+      <g fill="#bcd6e1" text-anchor="middle" font-size="15">
+        <text x="0" y="73">0</text><text x="100" y="73">100</text><text x="200" y="73">200</text>
+        <text x="300" y="73">300</text><text x="400" y="73">400</text><text x="500" y="73">500</text>
+        <text x="600" y="73">600</text><text x="700" y="73">700</text><text x="800" y="73">800</text>
+      </g>
+      <g text-anchor="end" font-weight="bold">
+        <text x="-18" y="133">C64</text>
+        <text x="-18" y="223">C64 + 1541</text>
+      </g>
+      <rect y="105" width="734.503" height="44" fill="#bcd6e1"/>
+      <rect y="195" width="187.571" height="44" fill="#efb575"/>
+      <rect x="187.571" y="195" width="475.315" height="44" fill="#73d7be"/>
+      <path d="M244.556 105v44M489.786 105v44M346.063 195v44M504.263 195v44" stroke="#102637" stroke-width="3"/>
+      <g text-anchor="middle" fill="#102637" font-weight="bold">
+        <text x="122" y="133">Run 1</text><text x="367" y="133">Run 2</text><text x="612" y="133">Run 3</text>
+        <text x="94" y="223">Upload</text><text x="267" y="223">Run 1</text><text x="425" y="223">Run 2</text><text x="584" y="223">Run 3</text>
+      </g>
+      <path d="M244.556 149v14l101.507 19v13M489.786 149v14l14.477 19v13M734.503 149v14l-71.617 19v13" stroke="#bcd6e1" stroke-dasharray="4 3" fill="none"/>
+      <text x="745" y="133">735k</text><text x="674" y="223">663k</text>
+    </g>
+    <text x="28" y="307" fill="#bcd6e1">A–D on the drive, E–H on the C64. Each shared run includes the command and the reply.</text>
+  </g>
+</svg>
