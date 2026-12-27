@@ -255,6 +255,7 @@ Completed first treatments:
 - [x] [`docs/interaction/why-booting-started-with-switches.md`](docs/interaction/why-booting-started-with-switches.md) — PDP-8 front-panel loading, RIM/BIN loader chain, octal/operator ergonomics, and bootstrap capability amplification.
 - [x] [`docs/architecture/why-unibus-made-a-small-computer-an-ecosystem.md`](docs/architecture/why-unibus-made-a-small-computer-an-ecosystem.md) — shared asynchronous bus, DMA-capable masters, memory-mapped devices, arbitration, and peripheral-platform economics.
 - [x] [`docs/architecture/why-the-6502-was-designed-backward-from-price.md`](docs/architecture/why-the-6502-was-designed-backward-from-price.md) — price target -> die area -> architecture/process/yield/documentation decisions.
+- [x] [Apple II speaker timing and ProDOS conventions](docs/interaction/what-did-the-apple-ii-bell-return.md) with a [6502 bus trace](experiments/apple-ii-bell/).
 - [x] [IBM AT refresh timing and error beeps](docs/architecture/how-the-at-timed-its-own-error-beep.md) with a [two-ROM diagnostic trace](experiments/at-refresh-beep/).
 - [x] [IBM PC and AT floppy motor waits](docs/architecture/how-long-did-ibm-wait-for-a-floppy-motor.md) with a [five-ROM comparison](experiments/floppy-motor-wait/).
 - [x] [IBM AT floppy DMA and MS-DOS recovery](docs/architecture/why-floppy-dma-stopped-at-64k.md) with a [boundary experiment and ROM trace](experiments/floppy-dma-boundary/).

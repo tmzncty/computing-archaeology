@@ -76,6 +76,8 @@ A signal can be regular enough to time a warning even when its rate fails a diag
 
 The experiment changes the indication read by the CPU while keeping memory and instruction execution intact. A real loss of DRAM refresh could also damage the state needed to run the diagnostic. No particular sound on a faulty machine follows from this trace alone.
 
+For a machine where the CPU times every speaker transition, see [What did the Apple II bell return?](../interaction/what-did-the-apple-ii-bell-return.md).
+
 ## Sources
 
 [^board]: IBM, *Technical Reference*, PC AT, September 1985, [p. 1-22, system timers](https://www.minuszerodegrees.net/manuals/IBM/IBM_5170_Technical_Reference_6280070_SEP85.pdf#page=38), [p. 1-24, RAM subsystem](https://www.minuszerodegrees.net/manuals/IBM/IBM_5170_Technical_Reference_6280070_SEP85.pdf#page=40) and [p. 5-32, port bit assignments](https://www.minuszerodegrees.net/manuals/IBM/IBM_5170_Technical_Reference_6280070_SEP85.pdf#page=204). IBM scans preserved by minus zero degrees.
