@@ -82,6 +82,8 @@ The verifier supplies interrupt responses, an inactive change line and synthetic
 
 The 1985 note describes a behavior visible in the 1981 code. The 625 ms rule is visible in the January 1984 code. The later timed path enforces a third rule. The comparison cannot tell us how the manual was edited. It does show how a test confined to factory settings could miss an entire revision of the interface.
 
+The same `WAITF` routine also [times the alarm when the AT rejects the refresh rate](how-the-at-timed-its-own-error-beep.md).
+
 ## Sources
 
 [^note]: IBM, *Technical Reference*, PC AT, September 1985, [p. 5-98, diskette programming note](https://www.minuszerodegrees.net/manuals/IBM/IBM_5170_Technical_Reference_6280070_SEP85.pdf#page=270). IBM scans here are preserved by minus zero degrees.
