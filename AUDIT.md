@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **132 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **133 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -182,7 +182,7 @@ Still missing:
 
 ### P1-D — The personal-computer compatibility stack
 
-Two PC BIOS case studies cover [serial status](docs/io/why-the-first-pc-could-miss-a-serial-timeout.md) and [timer and date compatibility](docs/architecture/why-the-floppy-driver-kept-the-date.md). The [clock source map](docs/references/pc-midnight-source-map.md) compares the board drawing, firmware and DOS consumers.
+PC BIOS case studies cover [serial status](docs/io/why-the-first-pc-could-miss-a-serial-timeout.md) and [timer and date compatibility](docs/architecture/why-the-floppy-driver-kept-the-date.md). The [clock source map](docs/references/pc-midnight-source-map.md) compares the board drawing, firmware and DOS consumers. [Floppy DMA on the AT](docs/architecture/why-floppy-dma-stopped-at-64k.md) connects the page register to the boundary check and DOS retry path. The [experiment](experiments/floppy-dma-boundary/) includes a ROM trace and reassembled DOS excerpts.
 
 Missing first treatments:
 
@@ -190,7 +190,7 @@ Missing first treatments:
 - Altair and the S-100 bus;
 - IBM PC bus -> ISA;
 - BIOS compatibility across vendors and machine generations;
-- DMA and interrupt controller programming beyond the timer and refresh paths;
+- DMA arbitration, word-channel programming and interrupt controller behavior beyond timer and refresh paths;
 - PC/AT keyboard controller;
 - A20 gate;
 - conventional/expanded/extended memory constraints;
