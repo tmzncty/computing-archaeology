@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **136 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **137 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -258,6 +258,8 @@ These matter to a full computing archaeology but can follow the hardware/infrast
 - database buffer pools and storage hierarchy.
 
 ### Displays, keyboards, mice and printing
+
+[Sinclair ZX81 display files](docs/interaction/what-did-a-blank-line-save-on-the-zx81.md) connect variable-length text rows with raster timing and memory moves. The [two-ROM trace](experiments/zx81-display-file/) covers the central text area.
 
 **Partial first treatment:** [inorganic thin-film EL displays and the ALE/ALD manufacturing bridge](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) covers portable-computer display constraints and one cross-industry process lineage. Period panel manuals, color EL, LCD/plasma transitions, and the broader display spine remain open.
 

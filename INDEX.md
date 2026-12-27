@@ -64,6 +64,7 @@ Start in [`docs/interaction/`](docs/interaction/) and [`case-studies/`](case-stu
 
 ### Displays and the portable-computer transition
 
+- [What did a blank line save on the ZX81?](docs/interaction/what-did-a-blank-line-save-on-the-zx81.md) — a 25-byte screen, a 793-byte screen and the cost of clearing both. [Experiment](experiments/zx81-display-file/) · [Source map](docs/references/zx81-display-source-map.md)
 - [Why thin-film electroluminescent displays mattered](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) — inorganic ACTFEL, GRiD Compass and DG/One, high-field reliability, power tradeoffs, and the historical EL → ALE/ALD manufacturing bridge; first treatment, with primary-source gaps explicitly recorded.
 
 ### Serial ports, telephone access and modem preservation
@@ -196,7 +197,7 @@ Coverage includes wire bonding, flip-chip, multidie packaging, hybrid bonding, m
 
 ## Experiments
 
-The repository currently contains **136 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
+The repository currently contains **137 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
 
 Do not treat experiment values as historical measurements unless a specific experiment explicitly says otherwise. Their purpose is to expose mechanism and tradeoff structure.
 
