@@ -107,6 +107,8 @@ For five rejected layouts the verifier then runs selected reassembled DOS instru
 
 The verifier supplies synthetic data for accepted requests. A zero in the table means setup passed. No drive spun, and the test cannot establish actual I/O latency, the frequency of awkward buffer placements or how other BIOS versions handled them.
 
+The [motor timing study](how-long-did-ibm-wait-for-a-floppy-motor.md) traces another cost of the same disk request across five IBM ROMs.
+
 ## What this teaches us
 
 One extra byte exposes three separate decisions. The board determines which address bits advance together. Firmware turns a possible wrong address into an error before the data command. DOS can absorb that error with a copy. In the aligned case we can even identify the exact 512 bytes the processor moved despite having a legal direct route.

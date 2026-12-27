@@ -38,7 +38,7 @@ Start with:
 - [`docs/interaction/`](docs/interaction/) — punched media, batch, teletypes, bootstraps and terminals;
 - [`docs/io/`](docs/io/) — System/360 channel programs, HASP printer recovery and IBM PC serial I/O;
 - [`case-studies/`](case-studies/) — ENIAC, CTSS, Multics and other machine/system transitions;
-- [`docs/architecture/`](docs/architecture/) — words, bytes, buses, [floppy DMA](docs/architecture/why-floppy-dma-stopped-at-64k.md), [IBM PC timekeeping](docs/architecture/why-the-floppy-driver-kept-the-date.md), microprocessor economics and package-level architecture;
+- [`docs/architecture/`](docs/architecture/) — words, bytes, buses, [floppy motor timing](docs/architecture/how-long-did-ibm-wait-for-a-floppy-motor.md), [floppy DMA](docs/architecture/why-floppy-dma-stopped-at-64k.md), [IBM PC timekeeping](docs/architecture/why-the-floppy-driver-kept-the-date.md), microprocessor economics and package-level architecture;
 - [`docs/standards/`](docs/standards/) — compatibility fossils.
 
 ### Manufacturing civilization
@@ -74,7 +74,7 @@ See [`docs/methodology/constraint-first-history.md`](docs/methodology/constraint
 
 ## Runnable archaeology
 
-The repository currently contains **133 runnable synthetic constraint experiments**.
+The repository currently contains **134 runnable synthetic constraint experiments**.
 
 They are intentionally small and usually dependency-free. The point is not to cosmetically imitate old machinery; it is to make a historical constraint visible:
 

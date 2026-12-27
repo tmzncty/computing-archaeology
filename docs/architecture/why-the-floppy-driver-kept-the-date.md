@@ -26,7 +26,7 @@ The board uses a 14.31818 MHz crystal. IBM describes a divide by three for the p
 
 ### The clock the caller sees
 
-The timer delivers periodic interrupts. BIOS software builds the time of day out of them. The handler at `F000:FEA5` increments a low word in memory, carries into a high word and tests the pair against `0018:00B0` (1,573,040 ticks). At equality it clears both words and writes **1** into a separate byte. The handler also maintains the diskette motor timeout and invokes the user tick hook.[^tick]
+The timer delivers periodic interrupts. BIOS software builds the time of day out of them. The handler at `F000:FEA5` increments a low word in memory, carries into a high word and tests the pair against `0018:00B0` (1,573,040 ticks). At equality it clears both words and writes **1** into a separate byte. The handler also maintains the [diskette motor timeout](how-long-did-ibm-wait-for-a-floppy-motor.md) and invokes the user tick hook.[^tick]
 
 | BIOS data address | Contents | Effect of reading via `INT 1Ah`, `AH=00h` |
 | --- | --- | --- |
