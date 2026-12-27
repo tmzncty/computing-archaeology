@@ -35,7 +35,7 @@ Start with:
 - [`docs/electromechanical/`](docs/electromechanical/) — relays and switching;
 - [`docs/electronic/`](docs/electronic/) — vacuum-tube electronics;
 - [`docs/memory/`](docs/memory/) — delay lines, CRT memory, drums, core, tape, disk, [floppy sector order](docs/memory/why-floppy-sector-zero-could-mean-one.md), [floppy media checks](docs/memory/why-a-matching-floppy-serial-meant-unknown.md) and later memory infrastructure;
-- [`docs/interaction/`](docs/interaction/) — punched media, batch, teletypes, bootstraps, terminals and [the Apple II bell](docs/interaction/what-did-the-apple-ii-bell-return.md);
+- [`docs/interaction/`](docs/interaction/) — punched media, batch, teletypes, bootstraps, terminals, [ZX81 display files](docs/interaction/what-did-a-blank-line-save-on-the-zx81.md) and [the Apple II bell](docs/interaction/what-did-the-apple-ii-bell-return.md);
 - [`docs/io/`](docs/io/) — System/360 channel programs, HASP printer recovery and IBM PC serial I/O;
 - [`case-studies/`](case-studies/) — ENIAC, CTSS, Multics and other machine/system transitions;
 - [`docs/architecture/`](docs/architecture/) — words, bytes, buses, [AT error beeps](docs/architecture/how-the-at-timed-its-own-error-beep.md), [floppy motor timing](docs/architecture/how-long-did-ibm-wait-for-a-floppy-motor.md), [floppy DMA](docs/architecture/why-floppy-dma-stopped-at-64k.md), [IBM PC timekeeping](docs/architecture/why-the-floppy-driver-kept-the-date.md), microprocessor economics and package-level architecture;
@@ -74,7 +74,7 @@ See [`docs/methodology/constraint-first-history.md`](docs/methodology/constraint
 
 ## Runnable archaeology
 
-The repository currently contains **136 runnable synthetic constraint experiments**.
+The repository currently contains **137 runnable synthetic constraint experiments**.
 
 They are intentionally small and usually dependency-free. The point is not to cosmetically imitate old machinery; it is to make a historical constraint visible:
 
