@@ -37,6 +37,7 @@ Start in [`docs/electromechanical/`](docs/electromechanical/), [`docs/electronic
 - [Eight queens in a floppy drive](docs/io/eight-queens-in-a-1541.md) — a 1541 counts all 92 solutions in one sector buffer. [Experiment](experiments/1541-queens/) · [Source map](docs/references/1541-queens-source-map.md)
 - [When the C64 waited for its drive](docs/io/when-the-c64-waited-for-its-drive.md) — two processors divide a search and meet again on the serial bus. [Experiment](experiments/1541-team/) · [Source map](docs/references/1541-team-source-map.md)
 - [How two 1541s heard one command](docs/io/how-two-1541s-heard-one-command.md) — a single upload starts two distinct drive jobs. [Experiment](experiments/1541-pair/) · [Source map](docs/references/1541-pair-source-map.md)
+- [Could a C64 keep four drives busy?](docs/io/could-a-c64-keep-four-drives-busy.md) — five processors share 45 searches and return four two-byte counts. [Experiment](experiments/1541-four/) · [Source map](docs/references/1541-four-source-map.md)
 - [Why floppy sector zero could mean one](docs/memory/why-floppy-sector-zero-could-mean-one.md) — CP/M skew, DOS track tables and the cost of missing a sector header. [Sector order experiment](experiments/floppy-sector-order/)
 - [Why a matching floppy serial number could mean “I don't know”](docs/memory/why-a-matching-floppy-serial-meant-unknown.md) — change signals, DISKCOPY serials and dirty buffers in MS-DOS 4.00. [Media check experiment](experiments/floppy-media-check/)
 - [Why storage media coexist: from punched cards to long-term archives](docs/memory/why-storage-media-coexist.md) — comparative map of removable media, bubble memory, flash, Optane, tape archives, glass/DNA research and preservation dependencies; first treatment, with device-level sources still to deepen.
@@ -201,7 +202,7 @@ Coverage includes wire bonding, flip-chip, multidie packaging, hybrid bonding, m
 
 ## Experiments
 
-The repository currently contains **141 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
+The repository currently contains **142 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
 
 Do not treat experiment values as historical measurements unless a specific experiment explicitly says otherwise. Their purpose is to expose mechanism and tradeoff structure.
 

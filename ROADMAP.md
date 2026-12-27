@@ -259,6 +259,7 @@ Completed first treatments:
 - [x] [Running eight queens on the 1541](docs/io/eight-queens-in-a-1541.md) with a [6502 program and two ROM checks](experiments/1541-queens/).
 - [x] [Divide work between a C64 and its 1541](docs/io/when-the-c64-waited-for-its-drive.md) and [measure the upload, overlap and wait](experiments/1541-team/).
 - [x] [Compare separate and shared 1541 launches](docs/io/how-two-1541s-heard-one-command.md) with [a C64 and two emulated drives](experiments/1541-pair/).
+- [x] [Measure a C64 with zero to four 1541s](docs/io/could-a-c64-keep-four-drives-busy.md) solving the [same rectangular chess problem](experiments/1541-four/).
 - [x] [Sinclair ZX81 display files](docs/interaction/what-did-a-blank-line-save-on-the-zx81.md) and a [two-ROM trace of clearing and scanning](experiments/zx81-display-file/).
 - [x] [Apple II speaker timing and ProDOS conventions](docs/interaction/what-did-the-apple-ii-bell-return.md) with a [6502 bus trace](experiments/apple-ii-bell/).
 - [x] [IBM AT refresh timing and error beeps](docs/architecture/how-the-at-timed-its-own-error-beep.md) with a [two-ROM diagnostic trace](experiments/at-refresh-beep/).
