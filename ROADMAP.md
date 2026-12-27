@@ -193,11 +193,13 @@ Completed first treatments:
 
 - [x] [`docs/interaction/why-batch-processing-made-sense.md`](docs/interaction/why-batch-processing-made-sense.md)
 - [x] [`experiments/batch-economics/`](experiments/batch-economics/)
+- [x] [System/360 channel completion](docs/io/why-channel-programs-needed-completion-status.md) and [channel trace](experiments/channel-completion-boundaries/)
+- [x] [HASP printer selection and output recovery](docs/io/when-one-page-meant-a-whole-data-set.md) and [page replay](experiments/hasp-page-replay/)
 
 Still deepen with:
 
 - original GM-NAA documentation;
-- operator manuals and machine-room procedures;
+- site procedures and operator accounts to compare with the HASP manuals;
 - job-control languages;
 - scheduler/accounting evolution;
 - labor history across more installations.

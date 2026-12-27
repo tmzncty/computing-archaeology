@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **125 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **128 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -12,19 +12,9 @@ This file separates three things that should not be confused:
 
 ## 1. Structural findings
 
-### README is now an archaeological layer itself
+### README and experiment coverage
 
-The root README still presents the repository largely as the early field sets. Its `Start here`, research-infrastructure, and runnable-experiment sections do not adequately expose the later tracks:
-
-- `MANUFACTURING.md`
-- `MATERIALS.md`
-- `MANUFACTURING-COMPLETION.md`
-- `POST-SCALING.md`
-- `SPEED.md`
-
-It also describes only the early experiment suite even though the repository now contains 125 runnable experiments.
-
-**Action:** keep the README concise and make it point to a current index rather than trying to enumerate every article and experiment forever.
+The [README](README.md) now points to the [current index](INDEX.md) and the major manufacturing and speed tracks. The [experiment runner](tools/run_experiments.py) discovers the default paths directly from the tree.
 
 ### ROADMAP is useful but chronologically stale in places
 
@@ -147,12 +137,13 @@ Missing first treatments:
 
 ### P1-A — Mainframe I/O and the printer queue
 
-Still missing:
+First treatments cover [offline tape staging](docs/interaction/why-batch-processing-made-sense.md), [System/360 channel programs](docs/io/why-channel-programs-needed-completion-status.md) and [IBM 1403 line printing, HASP spool selection and recovery](docs/io/when-one-page-meant-a-whole-data-set.md).
 
-- IBM channels / channel programs / selector and multiplexer channels;
+Still deepen:
+
+- selector and multiplexer channel implementations;
 - programmed I/O versus DMA versus channel processors;
-- line printers and offline printing;
-- SPOOL/HASP-style queues and why slow peripherals became files/queues;
+- site records of printer utilization, forms changes and handling of partial output;
 - interrupt controllers and I/O scheduling as hardware/software boundaries.
 
 This would pair naturally with the existing UNIBUS/DMA work: mainframes and minicomputers solved the `CPU should not babysit every byte` problem differently.
@@ -262,7 +253,7 @@ These matter to a full computing archaeology but can follow the hardware/infrast
 
 **Partial first treatment:** [inorganic thin-film EL displays and the ALE/ALD manufacturing bridge](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) covers portable-computer display constraints and one cross-industry process lineage. Period panel manuals, color EL, LCD/plasma transitions, and the broader display spine remain open.
 
-- line printers;
+- line printer mechanisms beyond the [buffered 1403 example](docs/io/when-one-page-meant-a-whole-data-set.md);
 - CRT raster scanning versus vector displays;
 - framebuffer memory;
 - character generators;
@@ -311,7 +302,7 @@ Power supplies + VRMs + decoupling + crystal oscillators + PLL/DLL + clock trees
 
 ### Field Set D — I/O becomes infrastructure
 
-First treatment: [System/360 channel completion and recovery](docs/io/why-channel-programs-needed-completion-status.md), with a [two-manual primary-source map](docs/references/system360-channel-completion-source-map.md). The proposed trace is not implemented.
+The [channel trace](experiments/channel-completion-boundaries/) and [page replay model](experiments/hasp-page-replay/) cover transfer status and interrupted output. See the [System/360 source map](docs/references/system360-channel-completion-source-map.md) and [printer and HASP source map](docs/references/hasp-printer-recovery-source-map.md).
 
 IBM channels + SPOOL/line printers + current loop/RS-232/UART/modems + interrupt/DMA evolution.
 

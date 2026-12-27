@@ -36,6 +36,7 @@ Start with:
 - [`docs/electronic/`](docs/electronic/) — vacuum-tube electronics;
 - [`docs/memory/`](docs/memory/) — delay lines, CRT memory, drums, core, tape, disk and later memory infrastructure;
 - [`docs/interaction/`](docs/interaction/) — punched media, batch, teletypes, bootstraps and terminals;
+- [`docs/io/`](docs/io/) — System/360 channel programs, IBM 1403 printing and HASP output recovery;
 - [`case-studies/`](case-studies/) — ENIAC, CTSS, Multics and other machine/system transitions;
 - [`docs/architecture/`](docs/architecture/) — words, bytes, buses, microprocessor economics and package-level architecture;
 - [`docs/standards/`](docs/standards/) — compatibility fossils.
@@ -73,7 +74,7 @@ See [`docs/methodology/constraint-first-history.md`](docs/methodology/constraint
 
 ## Runnable archaeology
 
-The repository currently contains **125 runnable synthetic constraint experiments**.
+The repository currently contains **128 runnable synthetic constraint experiments**.
 
 They are intentionally small and usually dependency-free. The point is not to cosmetically imitate old machinery; it is to make a historical constraint visible:
 
@@ -154,7 +155,7 @@ The highest-priority missing first treatments are summarized in [`AUDIT.md`](AUD
 1. **etch / plasma / RIE, epitaxy, anneal and process metrology**;
 2. **deeper primary-source histories of SRAM, FPM/EDO, EEPROM and Flash controllers**;
 3. **ordinary computer power supplies, VRMs, passives and clock distribution**;
-4. **mainframe channels, spooling, RS-232/UART/modems and disk geometry**;
+4. **channel implementations, print-room practice, RS-232/UART/modems and disk geometry**;
 5. **the S-100 -> IBM PC/ISA/BIOS compatibility stack**;
 6. **packet switching -> Ethernet -> TCP/IP -> routing/DNS/NIC evolution**.
 

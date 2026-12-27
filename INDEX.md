@@ -51,6 +51,11 @@ Start in [`docs/memory/`](docs/memory/).
 
 Start in [`docs/interaction/`](docs/interaction/) and [`case-studies/`](case-studies/).
 
+### Mainframe I/O and print recovery
+
+- [Why a channel program needed two kinds of completion](docs/io/why-channel-programs-needed-completion-status.md) — System/360 data and command chaining, with a [late unit check trace](experiments/channel-completion-boundaries/).
+- [When one page meant a whole data set](docs/io/when-one-page-meant-a-whole-data-set.md) — IBM 1403 printing, HASP spool selection and interrupted output, with a [page replay model](experiments/hasp-page-replay/) and [manual cross-checks](docs/references/hasp-printer-recovery-source-map.md).
+
 ### Displays and the portable-computer transition
 
 - [Why thin-film electroluminescent displays mattered](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) — inorganic ACTFEL, GRiD Compass and DG/One, high-field reliability, power tradeoffs, and the historical EL → ALE/ALD manufacturing bridge; first treatment, with primary-source gaps explicitly recorded.
@@ -180,7 +185,7 @@ Coverage includes wire bonding, flip-chip, multidie packaging, hybrid bonding, m
 
 ## Experiments
 
-The repository currently contains **more than 125 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
+The repository currently contains **128 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
 
 Do not treat experiment values as historical measurements unless a specific experiment explicitly says otherwise. Their purpose is to expose mechanism and tradeoff structure.
 
@@ -208,7 +213,7 @@ The highest-priority missing bridges are:
 1. semiconductor etch / epitaxy / anneal / metrology;
 2. deeper period sourcing for SRAM cell design, FPM/EDO transitions and Flash controller history;
 3. ordinary computer power supplies, VRMs and timing/clock distribution;
-4. mainframe I/O, spooling, serial interfaces and disk geometry;
+4. channel implementations, print-room practice, serial interfaces and disk geometry;
 5. the commodity-PC compatibility stack;
 6. packet switching, Ethernet, TCP/IP, routing, DNS and NIC evolution.
 
