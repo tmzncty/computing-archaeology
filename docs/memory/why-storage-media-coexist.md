@@ -108,7 +108,7 @@ Define synthetic media with mount latency M, position latency P, sustained rate 
 ## Open research queue
 
 - Punched-paper media: census original reports and patents; distinguish Jacquard control, Hollerith data representation, IBM formats and paper tape.
-- Floppy and Zip. The [floppy media check study](why-a-matching-floppy-serial-meant-unknown.md) covers removal and cache decisions. Physical sector layout, interchange, controller timing, error recovery and Zip mechanisms remain open.
+- Floppy and Zip. The [floppy media check study](why-a-matching-floppy-serial-meant-unknown.md) covers removal and cache decisions. The [sector order study](why-floppy-sector-zero-could-mean-one.md) follows CP/M translation and DOS track reads. Measured drive timing, error recovery and Zip mechanisms remain open.
 - ROM cartridge: specific bus maps, mapper circuitry, manufacture and software distribution; separate fixed ROM from writable cartridge variants.
 - Bubble memory: Bell Labs papers, field-generation and domain propagation, commercial Intel and other device manuals, deployment records, and reasons for withdrawal.
 - CD/DVD/Blu-ray: format books or available standards; pressed versus recordable versus rewritable media, optical geometry, ECC and compatibility.

@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **131 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **132 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -166,10 +166,12 @@ Still deepen:
 
 [Floppy media checks](docs/memory/why-a-matching-floppy-serial-meant-unknown.md) follow a drive change indication through BIOS status, MS-DOS volume identification and buffer handling. The [experiment](experiments/floppy-media-check/) includes optional checks against three reassembled source excerpts.
 
+[Floppy sector order](docs/memory/why-floppy-sector-zero-could-mean-one.md) covers CP/M translation, MS-DOS track requests and the IBM AT controller interface. The [experiment](experiments/floppy-sector-order/) separates physical interleave from software request order and tests the DOS call sequence.
+
 Still missing:
 
 - tracks, heads, cylinders and sectors as software-visible geometry;
-- floppy track layout, sector interleave and controller timing;
+- measured floppy timing, gap lengths, head switches and track-to-track skew;
 - bad-sector tables / sparing;
 - seek scheduling;
 - zone-bit recording;

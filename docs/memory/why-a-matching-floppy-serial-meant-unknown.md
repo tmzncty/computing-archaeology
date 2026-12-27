@@ -87,6 +87,8 @@ The [optional instruction check](../../experiments/floppy-media-check/#optional-
 
 These are constructed register inputs. We have neither measured the incidence of duplicate numbers nor run an entire DOS system through a physical exchange. A *keep* result establishes a control-flow decision. It says nothing about where a later write actually landed.
 
+The [next study](why-floppy-sector-zero-could-mean-one.md) follows the same copy utility into its track read, where the first sector is requested with a zero.
+
 ## What this teaches us
 
 The drive remembers an event. The boot sector supplies a number. The buffer records an obligation to preserve an edit. To understand why DOS can keep a disk it cannot positively identify, follow the return value all the way to the code responsible for that edit.
