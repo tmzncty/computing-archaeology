@@ -225,6 +225,10 @@ responses
 
 A terminal emulator is, in a real sense, an emulator of **behavioral expectations**, not necessarily of VT100 circuitry.
 
+## Before the escape sequence reaches the terminal
+
+The [VT100 and IBM PC serial case](../io/why-the-first-pc-could-miss-a-serial-timeout.md) follows the cable and control signals that determine whether a character ever reaches the terminal parser.
+
 ## Experiment
 
 See [`../../experiments/terminal-state/`](../../experiments/terminal-state/).

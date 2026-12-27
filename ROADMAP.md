@@ -193,11 +193,13 @@ Completed first treatments:
 
 - [x] [`docs/interaction/why-batch-processing-made-sense.md`](docs/interaction/why-batch-processing-made-sense.md)
 - [x] [`experiments/batch-economics/`](experiments/batch-economics/)
+- [x] [System/360 channel completion](docs/io/why-channel-programs-needed-completion-status.md) and [channel trace](experiments/channel-completion-boundaries/)
+- [x] [HASP printer selection and output recovery](docs/io/when-one-page-meant-a-whole-data-set.md) and [page replay](experiments/hasp-page-replay/)
 
 Still deepen with:
 
 - original GM-NAA documentation;
-- operator manuals and machine-room procedures;
+- site procedures and operator accounts to compare with the HASP manuals;
 - job-control languages;
 - scheduler/accounting evolution;
 - labor history across more installations.
@@ -218,6 +220,7 @@ Completed first treatments:
 - [x] [`case-studies/ctss/from-batch-to-conversation.md`](case-studies/ctss/from-batch-to-conversation.md)
 - [x] [`case-studies/multics/when-a-computer-became-a-utility.md`](case-studies/multics/when-a-computer-became-a-utility.md) — computer-utility goals, segmentation+paging, dynamic linking, protection rings, persistent shared service, and design-intent versus implementation caution.
 - [x] [`docs/interaction/why-the-vt100-still-lives-in-your-terminal.md`](docs/interaction/why-the-vt100-still-lives-in-your-terminal.md) — ANSI-mode terminal state, compact display commands, 80/132-column behavior, and compatibility after the physical terminal disappears.
+- [x] [VT100 and IBM PC serial signaling](docs/io/why-the-first-pc-could-miss-a-serial-timeout.md) and [1981 BIOS timeout experiment](experiments/pc-serial-timeout/)
 - [x] [`experiments/tty-budget/`](experiments/tty-budget/)
 - [x] [`experiments/time-sharing/`](experiments/time-sharing/)
 - [x] [`experiments/utility-sharing/`](experiments/utility-sharing/)
@@ -296,7 +299,7 @@ Still deepen with:
 - x86 compatibility layers;
 - legacy disk sector sizes and CHS/LBA transitions;
 - bus compatibility;
-- serial/modem conventions;
+- serial driver conventions beyond the 1981 PC BIOS and basic VT100;
 - file-format magic numbers and binary serialization fossils.
 
 ## M11 — Recurring constraints

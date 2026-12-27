@@ -40,10 +40,18 @@ Modern descriptor rings, scatter/gather DMA and completion queues similarly sepa
 - The cited 1969 DOS guide does not establish that every OS/360 or HASP operator used identical recovery procedures.
 - A complete command-specific account requires the relevant control-unit/device manual; CCW modifier meanings and sense data can be device-specific.
 
-## Bounded experiment brief (proposed, not implemented)
+## Experiment
 
-`experiments/channel-completion-boundaries/`: Python standard library, deterministic event trace only. Input: three synthetic CCWs (CCW1 data-chains to CCW2 within the same operation; CCW2 command-chains to CCW3 for the next operation if ending status permits), device-transfer end, delayed device end, and an injected unit check or unsuppressed incorrect-length condition in the failure trace. Output: ordered CPU/channel/device events, whether the next CCW may start, and synthetic status/residual count. Stop after the fixed trace and failure variant; no wall-clock waiting, hardware emulation or unbounded queue. The experiment illustrates why **transfer completion, device completion and error status are distinct**. It cannot prove IBM timing, actual status-bit encodings, historical throughput, or designer intent.
+Run the [channel completion trace](../../experiments/channel-completion-boundaries/) from the repository root.
 
-## Related bridge
+```bash
+python experiments/channel-completion-boundaries/channel_completion.py
+```
 
-This is a narrower continuation of the repository's missing **Field Set D — I/O becomes infrastructure**. It can later link to selector/multiplexor subchannel state and HASP checkpoint/restart, but neither is necessary to establish the present claim.
+One synthetic `START I/O` supplies a line from two areas of storage. CCW1 data-chains to CCW2. CCW2 requests command chaining to CCW3 for the next line. Both runs exhaust CCW2's byte count before the print cycle. Compare the late device status. Adding unit check to device end prevents the next write.
+
+The trace exposes the channel's internal progress. During successful command chaining the program does not receive a separate interrupt and byte count for each intermediate operation ([*Principles of Operation*, p. 103](https://vtda.org/docs/computing/IBM/Mainframe/Hardware/System/GA22-6821-8_System360PrinciplesOperation_Nov70.pdf#page=123)). The sequence models ordering only. It supplies no IBM timing or measured failure rates.
+
+## From a line to a listing
+
+[When one page meant a whole data set](when-one-page-meant-a-whole-data-set.md) follows a buffered 1403 write through the 2821 manual, then asks how HASP could continue an interrupted listing on a different printer.

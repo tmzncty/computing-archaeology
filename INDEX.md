@@ -51,14 +51,20 @@ Start in [`docs/memory/`](docs/memory/).
 
 Start in [`docs/interaction/`](docs/interaction/) and [`case-studies/`](case-studies/).
 
+### Mainframe I/O and print recovery
+
+- [Why a channel program needed two kinds of completion](docs/io/why-channel-programs-needed-completion-status.md) — System/360 data and command chaining, with a [late unit check trace](experiments/channel-completion-boundaries/).
+- [When one page meant a whole data set](docs/io/when-one-page-meant-a-whole-data-set.md) — IBM 1403 printing, HASP spool selection and interrupted output, with a [page replay model](experiments/hasp-page-replay/) and [manual cross-checks](docs/references/hasp-printer-recovery-source-map.md).
+
 ### Displays and the portable-computer transition
 
 - [Why thin-film electroluminescent displays mattered](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) — inorganic ACTFEL, GRiD Compass and DG/One, high-field reliability, power tradeoffs, and the historical EL → ALE/ALD manufacturing bridge; first treatment, with primary-source gaps explicitly recorded.
 
-### Telephone access and modem preservation
+### Serial ports, telephone access and modem preservation
 
+- [The character the IBM PC never sent](docs/io/why-the-first-pc-could-miss-a-serial-timeout.md) — VT100 and IBM PC signaling, null modems and one changed timeout mask in two 1981 BIOS revisions. [Experiment](experiments/pc-serial-timeout/) · [Source map](docs/references/pc-serial-timeout-source-map.md)
 - [Why 56k modems needed a digital end — D-Modem, V.90/V.91 and PCM channel constraints](docs/interaction/why-56k-modems-needed-a-digital-end.md) — first treatment, with a modern preservation lead and an unexecuted lab plan.
-- Still deepen: RS-232/UART control, Bell modem lineage, ISP modem-bank operations and the early packet-network substrate.
+- Still deepen: serial driver policies, Bell modem lineage, ISP modem-bank operations and the early packet-network substrate.
 
 ### Architecture and compatibility fossils
 
@@ -180,7 +186,7 @@ Coverage includes wire bonding, flip-chip, multidie packaging, hybrid bonding, m
 
 ## Experiments
 
-The repository currently contains **more than 125 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
+The repository currently contains **129 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
 
 Do not treat experiment values as historical measurements unless a specific experiment explicitly says otherwise. Their purpose is to expose mechanism and tradeoff structure.
 
@@ -208,7 +214,7 @@ The highest-priority missing bridges are:
 1. semiconductor etch / epitaxy / anneal / metrology;
 2. deeper period sourcing for SRAM cell design, FPM/EDO transitions and Flash controller history;
 3. ordinary computer power supplies, VRMs and timing/clock distribution;
-4. mainframe I/O, spooling, serial interfaces and disk geometry;
+4. channel implementations, print-room practice, serial drivers and disk geometry;
 5. the commodity-PC compatibility stack;
 6. packet switching, Ethernet, TCP/IP, routing, DNS and NIC evolution.
 

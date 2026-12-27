@@ -324,7 +324,7 @@ Modern computing is full of descendants:
 - CI jobs;
 - cloud batch services;
 - GPU training queues;
-- print spooling;
+- [print spooling and recovery on another printer](../io/when-one-page-meant-a-whole-data-set.md);
 - background data processing.
 
 The interfaces are better and the machines vastly different, but the scheduling question survives:

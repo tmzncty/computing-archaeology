@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **125 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **129 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -12,19 +12,9 @@ This file separates three things that should not be confused:
 
 ## 1. Structural findings
 
-### README is now an archaeological layer itself
+### README and experiment coverage
 
-The root README still presents the repository largely as the early field sets. Its `Start here`, research-infrastructure, and runnable-experiment sections do not adequately expose the later tracks:
-
-- `MANUFACTURING.md`
-- `MATERIALS.md`
-- `MANUFACTURING-COMPLETION.md`
-- `POST-SCALING.md`
-- `SPEED.md`
-
-It also describes only the early experiment suite even though the repository now contains 125 runnable experiments.
-
-**Action:** keep the README concise and make it point to a current index rather than trying to enumerate every article and experiment forever.
+The [README](README.md) now points to the [current index](INDEX.md) and the major manufacturing and speed tracks. The [experiment runner](tools/run_experiments.py) discovers the default paths directly from the tree.
 
 ### ROADMAP is useful but chronologically stale in places
 
@@ -147,29 +137,28 @@ Missing first treatments:
 
 ### P1-A — Mainframe I/O and the printer queue
 
-Still missing:
+First treatments cover [offline tape staging](docs/interaction/why-batch-processing-made-sense.md), [System/360 channel programs](docs/io/why-channel-programs-needed-completion-status.md) and [IBM 1403 line printing, HASP spool selection and recovery](docs/io/when-one-page-meant-a-whole-data-set.md).
 
-- IBM channels / channel programs / selector and multiplexer channels;
+Still deepen:
+
+- selector and multiplexer channel implementations;
 - programmed I/O versus DMA versus channel processors;
-- line printers and offline printing;
-- SPOOL/HASP-style queues and why slow peripherals became files/queues;
+- site records of printer utilization, forms changes and handling of partial output;
 - interrupt controllers and I/O scheduling as hardware/software boundaries.
 
 This would pair naturally with the existing UNIBUS/DMA work: mainframes and minicomputers solved the `CPU should not babysit every byte` problem differently.
 
 ### P1-B — Serial interfaces, modem control and current loop
 
-Still missing:
+[The character the IBM PC never sent](docs/io/why-the-first-pc-could-miss-a-serial-timeout.md) covers RS-232 terminal and modem roles, data and control pins, null modems, 20 mA options, the 8250 divider and two BIOS revisions. The [timeout experiment](experiments/pc-serial-timeout/) includes a dependency-free model and a separate instruction-level check against preserved images.
 
-- teletype current loop as electrical interface;
-- EIA/RS-232 DTE/DCE distinction;
-- TXD/RXD plus RTS/CTS/DTR/DSR/DCD/RI;
-- null modems;
-- Bell modem lineage beyond a passing mention;
-- UARTs and baud-rate generators;
-- why serial control lines survived into software APIs long after acoustic modems disappeared.
+Still deepen:
 
-**Partial first treatment:** [56k digital modem topology and D-Modem preservation lead](docs/interaction/why-56k-modems-needed-a-digital-end.md) covers the V.34 → V.90/V.91/V.92 transition, PCM bearer constraints and a proposed reproduction experiment. Earlier Bell modem lineage, physical serial control, period ISP equipment and independently measured experiments remain open.
+- Model 33 current loop circuits and service practice;
+- Bell modem lineage and Hayes command processing;
+- serial driver APIs, later UART buffering and the survival of modem control lines.
+
+**Partial first treatment:** [56k digital modem topology and D-Modem preservation lead](docs/interaction/why-56k-modems-needed-a-digital-end.md) covers the V.34 → V.90/V.91/V.92 transition, PCM bearer constraints and a proposed reproduction experiment. Period ISP equipment and independently measured modem experiments remain open.
 
 ### P1-C — Disk and removable-media geometry after RAMAC 
 
@@ -262,7 +251,7 @@ These matter to a full computing archaeology but can follow the hardware/infrast
 
 **Partial first treatment:** [inorganic thin-film EL displays and the ALE/ALD manufacturing bridge](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) covers portable-computer display constraints and one cross-industry process lineage. Period panel manuals, color EL, LCD/plasma transitions, and the broader display spine remain open.
 
-- line printers;
+- line printer mechanisms beyond the [buffered 1403 example](docs/io/when-one-page-meant-a-whole-data-set.md);
 - CRT raster scanning versus vector displays;
 - framebuffer memory;
 - character generators;
@@ -311,9 +300,9 @@ Power supplies + VRMs + decoupling + crystal oscillators + PLL/DLL + clock trees
 
 ### Field Set D — I/O becomes infrastructure
 
-First treatment: [System/360 channel completion and recovery](docs/io/why-channel-programs-needed-completion-status.md), with a [two-manual primary-source map](docs/references/system360-channel-completion-source-map.md). The proposed trace is not implemented.
+The [channel trace](experiments/channel-completion-boundaries/) and [page replay model](experiments/hasp-page-replay/) cover transfer status and interrupted output. See the [System/360 source map](docs/references/system360-channel-completion-source-map.md) and [printer and HASP source map](docs/references/hasp-printer-recovery-source-map.md).
 
-IBM channels + SPOOL/line printers + current loop/RS-232/UART/modems + interrupt/DMA evolution.
+The [serial source map](docs/references/pc-serial-timeout-source-map.md) connects terminal wiring to BIOS calls. Interrupt and DMA evolution, later serial drivers and Bell modem history remain open.
 
 ### Field Set E — Storage geometry gets hidden
 
