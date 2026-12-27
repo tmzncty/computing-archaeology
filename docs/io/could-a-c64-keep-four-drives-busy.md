@@ -86,6 +86,8 @@ Zimmermann had to get a picture back. We could leave every successful chess posi
 
 In the old eight-by-eight trial even a single upload cost most of a solo search. Here each drive could spend nine jobs on the same instructions and send back two bytes of useful data. The four drives found 6,282 solutions between them. Eight bytes told the C64 how many.
 
+[How long would it take to bring back a whole picture?](painting-mandelbrot-with-four-1541s.md)
+
 ## Sources
 
 [^trace]: [Source map and measurement boundaries](../references/1541-four-source-map.md), [program and reproduction instructions](../../experiments/1541-four/) and [recorded observations](../../experiments/1541-four/trials.csv).
