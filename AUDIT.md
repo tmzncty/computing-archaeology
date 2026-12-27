@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **138 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **139 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -189,6 +189,8 @@ Still missing:
 PC BIOS case studies cover [serial status](docs/io/why-the-first-pc-could-miss-a-serial-timeout.md) and [timer and date compatibility](docs/architecture/why-the-floppy-driver-kept-the-date.md). The [clock source map](docs/references/pc-midnight-source-map.md) compares the board drawing, firmware and DOS consumers. [Floppy DMA on the AT](docs/architecture/why-floppy-dma-stopped-at-64k.md) connects the page register to the boundary check and DOS retry path. The [experiment](experiments/floppy-dma-boundary/) includes a ROM trace and reassembled DOS excerpts.
 
 [Commodore 1541 directory listings](docs/io/why-list-4-missed-five-commodore-files.md) follow disk metadata through the drive formatter and the C64 BASIC interpreter. The [ROM experiment](experiments/1541-directory/) supplies the serial transport.
+
+[Eight queens in a floppy drive](docs/io/eight-queens-in-a-1541.md) follows the 1541 command interpreter into a new [one-page 6502 program](experiments/1541-queens/). The trace assumes exclusive use of one buffer and omits interrupts and serial timing.
 
 [Floppy motor startup](docs/architecture/how-long-did-ibm-wait-for-a-floppy-motor.md) compares the published retry advice and minimum waits with [five IBM ROM traces](experiments/floppy-motor-wait/). This covers firmware policy and shared shutdown timing. Physical acceleration, retries on real media and other vendors remain open.
 

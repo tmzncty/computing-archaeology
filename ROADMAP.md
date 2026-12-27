@@ -256,6 +256,7 @@ Completed first treatments:
 - [x] [`docs/architecture/why-unibus-made-a-small-computer-an-ecosystem.md`](docs/architecture/why-unibus-made-a-small-computer-an-ecosystem.md) — shared asynchronous bus, DMA-capable masters, memory-mapped devices, arbitration, and peripheral-platform economics.
 - [x] [`docs/architecture/why-the-6502-was-designed-backward-from-price.md`](docs/architecture/why-the-6502-was-designed-backward-from-price.md) — price target -> die area -> architecture/process/yield/documentation decisions.
 - [x] [Commodore 1541 directory formatting and C64 BASIC](docs/io/why-list-4-missed-five-commodore-files.md) with a [drive and host ROM trace](experiments/1541-directory/).
+- [x] [Running eight queens on the 1541](docs/io/eight-queens-in-a-1541.md) with a [6502 program and two ROM checks](experiments/1541-queens/).
 - [x] [Sinclair ZX81 display files](docs/interaction/what-did-a-blank-line-save-on-the-zx81.md) and a [two-ROM trace of clearing and scanning](experiments/zx81-display-file/).
 - [x] [Apple II speaker timing and ProDOS conventions](docs/interaction/what-did-the-apple-ii-bell-return.md) with a [6502 bus trace](experiments/apple-ii-bell/).
 - [x] [IBM AT refresh timing and error beeps](docs/architecture/how-the-at-timed-its-own-error-beep.md) with a [two-ROM diagnostic trace](experiments/at-refresh-beep/).
