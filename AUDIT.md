@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **130 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **131 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -164,10 +164,12 @@ Still deepen:
 
 **Partial comparative treatment:** [storage media coexistence and archival dependency chains](docs/memory/why-storage-media-coexist.md) adds a mechanism/workload map covering removable magnetic and optical media, flash, bubble memory, Optane, tape archival deployment, and glass/DNA research. It does not close the device-specific geometry, controller, interface or period-source gaps listed below.
 
+[Floppy media checks](docs/memory/why-a-matching-floppy-serial-meant-unknown.md) follow a drive change indication through BIOS status, MS-DOS volume identification and buffer handling. The [experiment](experiments/floppy-media-check/) includes optional checks against three reassembled source excerpts.
+
 Still missing:
 
 - tracks, heads, cylinders and sectors as software-visible geometry;
-- floppy disks and sector interleave;
+- floppy track layout, sector interleave and controller timing;
 - bad-sector tables / sparing;
 - seek scheduling;
 - zone-bit recording;
