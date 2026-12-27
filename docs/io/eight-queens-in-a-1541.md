@@ -91,6 +91,8 @@ The verifier also compares every finished board in order with an independent sea
 
 On the demonstration disk, `DISPLAY T&S` asks the drive for a byte at `$0500`. In this experiment we ask the drive to treat the very same byte as an instruction. The distinction costs one letter in the command. The harder decision is what to bring back. Keeping a tally instead of a gallery of boards leaves room for the program, its working memory and the answer in a single sector buffer, with three bytes to spare.
 
+The next experiment, [When the C64 waited for its drive](when-the-c64-waited-for-its-drive.md), gives half the board to the computer and follows both processors across the serial bus.
+
 ## Sources
 
 [^disk]: [1540024-02 test/demo disk](https://www.zimmers.net/anonftp/pub/cbm/demodisks/drives/1541-demo.1540024-02.d64.gz), [directory entries and token locations](../references/1541-queens-source-map.md#two-basic-lines). The image contains examples of memory commands. The queens program was written for this experiment.
