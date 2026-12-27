@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **128 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **129 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -150,17 +150,15 @@ This would pair naturally with the existing UNIBUS/DMA work: mainframes and mini
 
 ### P1-B — Serial interfaces, modem control and current loop
 
-Still missing:
+[The character the IBM PC never sent](docs/io/why-the-first-pc-could-miss-a-serial-timeout.md) covers RS-232 terminal and modem roles, data and control pins, null modems, 20 mA options, the 8250 divider and two BIOS revisions. The [timeout experiment](experiments/pc-serial-timeout/) includes a dependency-free model and a separate instruction-level check against preserved images.
 
-- teletype current loop as electrical interface;
-- EIA/RS-232 DTE/DCE distinction;
-- TXD/RXD plus RTS/CTS/DTR/DSR/DCD/RI;
-- null modems;
-- Bell modem lineage beyond a passing mention;
-- UARTs and baud-rate generators;
-- why serial control lines survived into software APIs long after acoustic modems disappeared.
+Still deepen:
 
-**Partial first treatment:** [56k digital modem topology and D-Modem preservation lead](docs/interaction/why-56k-modems-needed-a-digital-end.md) covers the V.34 → V.90/V.91/V.92 transition, PCM bearer constraints and a proposed reproduction experiment. Earlier Bell modem lineage, physical serial control, period ISP equipment and independently measured experiments remain open.
+- Model 33 current loop circuits and service practice;
+- Bell modem lineage and Hayes command processing;
+- serial driver APIs, later UART buffering and the survival of modem control lines.
+
+**Partial first treatment:** [56k digital modem topology and D-Modem preservation lead](docs/interaction/why-56k-modems-needed-a-digital-end.md) covers the V.34 → V.90/V.91/V.92 transition, PCM bearer constraints and a proposed reproduction experiment. Period ISP equipment and independently measured modem experiments remain open.
 
 ### P1-C — Disk and removable-media geometry after RAMAC 
 
@@ -304,7 +302,7 @@ Power supplies + VRMs + decoupling + crystal oscillators + PLL/DLL + clock trees
 
 The [channel trace](experiments/channel-completion-boundaries/) and [page replay model](experiments/hasp-page-replay/) cover transfer status and interrupted output. See the [System/360 source map](docs/references/system360-channel-completion-source-map.md) and [printer and HASP source map](docs/references/hasp-printer-recovery-source-map.md).
 
-IBM channels + SPOOL/line printers + current loop/RS-232/UART/modems + interrupt/DMA evolution.
+The [serial source map](docs/references/pc-serial-timeout-source-map.md) connects terminal wiring to BIOS calls. Interrupt and DMA evolution, later serial drivers and Bell modem history remain open.
 
 ### Field Set E — Storage geometry gets hidden
 

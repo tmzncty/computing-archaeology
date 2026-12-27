@@ -66,7 +66,9 @@ Synthetic lower bounds for a 1 MiB payload, excluding all framing, retransmissio
 
 The packet network that displaced dial-up can now carry a simulated telephone bearer inside which a modem link and PPP carry packets again. This is not a reconstruction of every historical physical component, tariff, maintenance practice or user experience. It does make the old boundary executable: a software replacement still needs to satisfy the timing, sample and protocol contract of a telephone system.
 
-Further research: Bell 103/212 and acoustic coupling; DTE/DCE, RS-232, UARTs and Hayes commands; K56flex/x2 interoperability; primary remote-access-server manuals, PRI/T1/E1 channel allocation, call admission and ISP operations; the transition from hardware DSP banks to software implementations. Credit the hobbyist preservation community and modem/PBX maintainers without treating their reports as archival proof of earlier practice.
+For the connection between the computer and modem, [The character the IBM PC never sent](../io/why-the-first-pc-could-miss-a-serial-timeout.md) follows RS-232 signals into an 8250 UART and the PC BIOS.
+
+Further research: Bell 103/212 and acoustic coupling; Hayes commands; K56flex/x2 interoperability; primary remote-access-server manuals, PRI/T1/E1 channel allocation, call admission and ISP operations; the transition from hardware DSP banks to software implementations. Credit the hobbyist preservation community and modem/PBX maintainers without treating their reports as archival proof of earlier practice.
 
 [^v32]: D-Modem, V.32bis standard summary (1991 recommendation), https://d-modem.github.io/D-Modem/standards/v32bis/ (modern technical summary).
 [^v34]: ITU-T V.34 recommendation, https://www.itu.int/rec/T-REC-V.34/en (primary standard).
