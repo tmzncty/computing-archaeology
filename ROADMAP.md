@@ -255,6 +255,7 @@ Completed first treatments:
 - [x] [`docs/interaction/why-booting-started-with-switches.md`](docs/interaction/why-booting-started-with-switches.md) — PDP-8 front-panel loading, RIM/BIN loader chain, octal/operator ergonomics, and bootstrap capability amplification.
 - [x] [`docs/architecture/why-unibus-made-a-small-computer-an-ecosystem.md`](docs/architecture/why-unibus-made-a-small-computer-an-ecosystem.md) — shared asynchronous bus, DMA-capable masters, memory-mapped devices, arbitration, and peripheral-platform economics.
 - [x] [`docs/architecture/why-the-6502-was-designed-backward-from-price.md`](docs/architecture/why-the-6502-was-designed-backward-from-price.md) — price target -> die area -> architecture/process/yield/documentation decisions.
+- [x] [IBM AT floppy DMA and MS-DOS recovery](docs/architecture/why-floppy-dma-stopped-at-64k.md) with a [boundary experiment and ROM trace](experiments/floppy-dma-boundary/).
 - [x] [IBM PC timer channels and DOS date maintenance](docs/architecture/why-the-floppy-driver-kept-the-date.md) with a [midnight rollover experiment](experiments/pc-midnight/)
 - [x] [`experiments/bootstrap-chain/`](experiments/bootstrap-chain/)
 - [x] [`experiments/shared-bus/`](experiments/shared-bus/)

@@ -105,6 +105,8 @@ Why 152? There are 24 steps of six slots, one step of seven from 21 to 2 and one
 
 The [assembly check](../../experiments/floppy-sector-order/#optional-dos-instruction-check) reproduced four table sizes and 24 driver call sequences from selected DOS instructions. The timing tables are synthetic. They omit gaps of unequal length, motor startup, head changes, DMA boundary handling, retries and any initial rotational wait. They establish no particular machine's throughput.
 
+The [next study](../architecture/why-floppy-dma-stopped-at-64k.md) takes the same BIOS count calculation across a 64 KiB memory boundary and follows DOS through the retry.
+
 ## What this teaches us
 
 A sector number can be an index, a recorded identifier or a clue to physical position. The question beside that zero in `DISKCOPY` is a useful way into all three. To decide whether interleaving helps, find out who has to ask for the next sector and when that request can be ready.
