@@ -138,6 +138,7 @@ Completed first treatments:
 - [x] [`docs/memory/why-core-memory-was-worth-weaving.md`](docs/memory/why-core-memory-was-worth-weaving.md) — coincident-current core memory, destructive read/restore, and labor.
 - [x] [`docs/memory/why-tape-made-you-think-sequentially.md`](docs/memory/why-tape-made-you-think-sequentially.md) — sequential tape geometry, vacuum buffering, interblock gaps, blocking, and stream-oriented algorithms.
 - [x] [`docs/memory/why-disk-made-random-access-a-business-feature.md`](docs/memory/why-disk-made-random-access-a-business-feature.md) — RAMAC direct-access motivation, moving-head geometry, manufacturing, and the new software obligations created by freedom from sequence.
+- [x] [Floppy change signals and MS-DOS buffer decisions](docs/memory/why-a-matching-floppy-serial-meant-unknown.md) with a [media check experiment](experiments/floppy-media-check/).
 - [x] [`experiments/serial-memory/`](experiments/serial-memory/)
 - [x] [`experiments/crt-refresh/`](experiments/crt-refresh/)
 - [x] [`experiments/drum-timing/`](experiments/drum-timing/)

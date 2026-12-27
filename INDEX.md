@@ -33,6 +33,7 @@ Start in [`docs/electromechanical/`](docs/electromechanical/), [`docs/electronic
 - magnetic core;
 - tape locality;
 - RAMAC/direct-access disk.
+- [Why a matching floppy serial number could mean “I don't know”](docs/memory/why-a-matching-floppy-serial-meant-unknown.md) — change signals, DISKCOPY serials and dirty buffers in MS-DOS 4.00. [Media check experiment](experiments/floppy-media-check/)
 - [Why storage media coexist: from punched cards to long-term archives](docs/memory/why-storage-media-coexist.md) — comparative map of removable media, bubble memory, flash, Optane, tape archives, glass/DNA research and preservation dependencies; first treatment, with device-level sources still to deepen.
 
 - [MFlashKV (2026): accelerator-driven storage I/O](docs/memory/mflashkv-accelerator-driven-storage.md) — contemporary case; model-aware KV placement, device-side queues, overlap constraints and synthetic latency exercise; paper full text and historical lineage pending.
@@ -187,7 +188,7 @@ Coverage includes wire bonding, flip-chip, multidie packaging, hybrid bonding, m
 
 ## Experiments
 
-The repository currently contains **130 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
+The repository currently contains **131 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
 
 Do not treat experiment values as historical measurements unless a specific experiment explicitly says otherwise. Their purpose is to expose mechanism and tradeoff structure.
 

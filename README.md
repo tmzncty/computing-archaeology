@@ -34,7 +34,7 @@ Start with:
 - [`docs/mechanical/`](docs/mechanical/) — mechanical arithmetic and carry;
 - [`docs/electromechanical/`](docs/electromechanical/) — relays and switching;
 - [`docs/electronic/`](docs/electronic/) — vacuum-tube electronics;
-- [`docs/memory/`](docs/memory/) — delay lines, CRT memory, drums, core, tape, disk and later memory infrastructure;
+- [`docs/memory/`](docs/memory/) — delay lines, CRT memory, drums, core, tape, disk, [floppy media checks](docs/memory/why-a-matching-floppy-serial-meant-unknown.md) and later memory infrastructure;
 - [`docs/interaction/`](docs/interaction/) — punched media, batch, teletypes, bootstraps and terminals;
 - [`docs/io/`](docs/io/) — System/360 channel programs, HASP printer recovery and IBM PC serial I/O;
 - [`case-studies/`](case-studies/) — ENIAC, CTSS, Multics and other machine/system transitions;
@@ -74,7 +74,7 @@ See [`docs/methodology/constraint-first-history.md`](docs/methodology/constraint
 
 ## Runnable archaeology
 
-The repository currently contains **130 runnable synthetic constraint experiments**.
+The repository currently contains **131 runnable synthetic constraint experiments**.
 
 They are intentionally small and usually dependency-free. The point is not to cosmetically imitate old machinery; it is to make a historical constraint visible:
 

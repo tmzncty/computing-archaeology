@@ -65,6 +65,8 @@ The DOS conversion uses integer arithmetic equivalent to `ticks × 5 × 65,536 �
 
 ### One tick later, did the disk change?
 
+The example here assumes the same drive without a change line. The [follow-up on change-line drives](../memory/why-a-matching-floppy-serial-meant-unknown.md) traces an additional timer call after a drive switch and shows what the kernel does with an uncertain answer.
+
 For a positive difference the driver accepts up to and including 36 ticks as recent. At 37 it reports uncertainty. Repeated checks with zero elapsed ticks get a separate safeguard. Starting with a cleared access counter, the fifth such check returns uncertainty even if the clock has stopped advancing.[^disk]
 
 Consider two accesses exactly one tick apart. The driver subtracts the saved time as a 32-bit quantity. The BIOS clock wraps at a much smaller number.
