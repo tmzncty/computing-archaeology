@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **143 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **144 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -199,6 +199,8 @@ PC BIOS case studies cover [serial status](docs/io/why-the-first-pc-could-miss-a
 [A C64 with four 1541s](docs/io/could-a-c64-keep-four-drives-busy.md) extends the [timing comparison](experiments/1541-four/) to five processors. Electrical loading and timing on a physical chain remain open.
 
 [Painting the Mandelbrot set](docs/io/painting-mandelbrot-with-four-1541s.md) tests [two ways to collect the pixels](experiments/1541-mandelbrot/). Period reports document single-drive rendering. The four-drive program is a new reconstruction.
+
+[Life on a C64 and four 1541s](docs/io/can-a-glider-cross-a-serial-cable.md) tests [repeated communication between generations](experiments/1541-life/). The PET precedent is documented separately from the new four-drive design.
 
 [Floppy motor startup](docs/architecture/how-long-did-ibm-wait-for-a-floppy-motor.md) compares the published retry advice and minimum waits with [five IBM ROM traces](experiments/floppy-motor-wait/). This covers firmware policy and shared shutdown timing. Physical acceleration, retries on real media and other vendors remain open.
 
