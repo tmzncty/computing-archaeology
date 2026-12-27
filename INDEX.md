@@ -53,6 +53,10 @@ Start in [`docs/memory/`](docs/memory/).
 
 Start in [`docs/interaction/`](docs/interaction/) and [`case-studies/`](case-studies/).
 
+### Sound and interaction
+
+- [What did the Apple II bell return?](docs/interaction/what-did-the-apple-ii-bell-return.md) — a speaker switch, two ProDOS utilities and a keyboard loop that depends on the zero flag. [Experiment](experiments/apple-ii-bell/) · [Source map](docs/references/apple-ii-bell-source-map.md)
+
 ### Mainframe I/O and print recovery
 
 - [Why a channel program needed two kinds of completion](docs/io/why-channel-programs-needed-completion-status.md) — System/360 data and command chaining, with a [late unit check trace](experiments/channel-completion-boundaries/).
@@ -192,7 +196,7 @@ Coverage includes wire bonding, flip-chip, multidie packaging, hybrid bonding, m
 
 ## Experiments
 
-The repository currently contains **135 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
+The repository currently contains **136 runnable synthetic constraint experiments**; most are exercised across the existing CI suites.
 
 Do not treat experiment values as historical measurements unless a specific experiment explicitly says otherwise. Their purpose is to expose mechanism and tradeoff structure.
 

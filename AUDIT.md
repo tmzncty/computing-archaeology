@@ -2,7 +2,7 @@
 
 This is a structural audit of `computing-archaeology` after the manufacturing, materials, post-scaling, and speed-infrastructure expansions.
 
-The repository now has **135 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
+The repository now has **136 runnable constraint experiments** and unusually deep coverage of manufacturing. The main risk is no longer lack of material everywhere; it is **uneven depth**: some lower manufacturing layers have many articles while several central computing lineages still have no first-pass treatment.
 
 This file separates three things that should not be confused:
 
@@ -96,6 +96,8 @@ Missing first treatments:
 **Why this is P0:** every logic family assumes a power-distribution system that the architecture diagram usually erases.
 
 ### P0-D — Clock and timing infrastructure
+
+[Apple II speaker timing](docs/interaction/what-did-the-apple-ii-bell-return.md) follows a software delay loop from the Monitor into two ProDOS utilities. The [bus trace](experiments/apple-ii-bell/) checks each access and the flag used by the caller.
 
 [IBM AT power-on diagnostics](docs/architecture/how-the-at-timed-its-own-error-beep.md) use the refresh indication to check speed and time a warning. The [two-ROM experiment](experiments/at-refresh-beep/) isolates a change to one end of the accepted range.
 
