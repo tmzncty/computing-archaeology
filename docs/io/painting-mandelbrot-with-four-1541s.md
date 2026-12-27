@@ -93,6 +93,8 @@ The black stripes in the opening picture tell us something the final bitmap cann
 
 For this view, with these emulated machines, sending a picture paid off. Zooming to a different region, changing the iteration limit or asking for more colors would change the balance. We have yet to measure it on a physical chain of drives.
 
+[What if every drive needs its neighbors’ results before it can go on?](can-a-glider-cross-a-serial-cable.md)
+
 ## Sources
 
 [^zimmermann]: Kurt Zimmermann, [“3D Chaos,” *64’er*, October 1991, p. 28](https://kekse.biz/home/zines/64er/64er_1991_10.pdf#page=28) and [p. 33, “Weitere Tips,” item 6](https://kekse.biz/home/zines/64er/64er_1991_10.pdf#page=33).
