@@ -4,7 +4,7 @@ Start with a question. Each branch follows a set of engineering constraints. The
 
 [Method](docs/methodology/constraint-first-history.md) · [Guided comparisons](README.md#reading-paths) · [Research maps](#research-maps) · [Open questions](AUDIT.md) · [Milestones](ROADMAP.md)
 
-The tree includes **155 articles**, **8 case studies**, **144 experiments** and **34 source guides**. The method is listed separately. An experiment link opens a related runnable exercise. Check its assumptions before treating a number as evidence. A page without an experiment link may still contain a worked example or a proposed lab.
+The tree includes **155 articles**, **9 case studies**, **144 experiments** and **34 source guides**. The method is listed separately. An experiment link opens a related runnable exercise. Check its assumptions before treating a number as evidence. A page without an experiment link may still contain a worked example or a proposed lab.
 
 | Branch | What you can follow |
 |---|---|
@@ -124,6 +124,7 @@ Source guides · [Cards, disks, buses and shared machines](docs/references/forgo
 - [Sinclair ZX81 and the price of a blank line](docs/interaction/what-did-a-blank-line-save-on-the-zx81.md) · [Experiment](experiments/zx81-display-file/) · [Sources](docs/references/zx81-display-source-map.md)
 - [Thin-film electroluminescence and portable displays](docs/interaction/why-thin-film-electroluminescent-displays-mattered.md) — A first treatment with gaps in primary evidence.
 - [DEC Alpha and Shenwei after commercial exit](docs/architecture/alpha-and-shenwei-after-commercial-exit.md) — The instruction-level relationship remains open.
+- Case study · [Why did a new SSD cut the graphics slot to x8?](case-studies/contemporary-practice/2024-where-the-gen5-lanes-came-from.md) — Track CPU and chipset lanes on two desktop boards.
 
 ### IBM PC and AT firmware
 
